@@ -1,0 +1,121 @@
+public final class jm/droid/lib/smartadapter/interaction/SmartItemTouchCallback : androidx/recyclerview/widget/ItemTouchHelper$Callback {
+	public fun <init> (Ljm/droid/lib/smartadapter/ISmartAdapter;IILjm/droid/lib/smartadapter/interaction/SmartItemTouchCallback$Policy;ZZ)V
+	public synthetic fun <init> (Ljm/droid/lib/smartadapter/ISmartAdapter;IILjm/droid/lib/smartadapter/interaction/SmartItemTouchCallback$Policy;ZZILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public fun <init> (Ljm/droid/lib/smartadapter/SmartAdapterHost;IILjm/droid/lib/smartadapter/interaction/SmartItemTouchCallback$Policy;ZZ)V
+	public synthetic fun <init> (Ljm/droid/lib/smartadapter/SmartAdapterHost;IILjm/droid/lib/smartadapter/interaction/SmartItemTouchCallback$Policy;ZZILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public fun clearView (Landroidx/recyclerview/widget/RecyclerView;Landroidx/recyclerview/widget/RecyclerView$ViewHolder;)V
+	public fun getMovementFlags (Landroidx/recyclerview/widget/RecyclerView;Landroidx/recyclerview/widget/RecyclerView$ViewHolder;)I
+	public fun isItemViewSwipeEnabled ()Z
+	public fun isLongPressDragEnabled ()Z
+	public fun onChildDraw (Landroid/graphics/Canvas;Landroidx/recyclerview/widget/RecyclerView;Landroidx/recyclerview/widget/RecyclerView$ViewHolder;FFIZ)V
+	public fun onChildDrawOver (Landroid/graphics/Canvas;Landroidx/recyclerview/widget/RecyclerView;Landroidx/recyclerview/widget/RecyclerView$ViewHolder;FFIZ)V
+	public fun onMove (Landroidx/recyclerview/widget/RecyclerView;Landroidx/recyclerview/widget/RecyclerView$ViewHolder;Landroidx/recyclerview/widget/RecyclerView$ViewHolder;)Z
+	public fun onSelectedChanged (Landroidx/recyclerview/widget/RecyclerView$ViewHolder;I)V
+	public fun onSwiped (Landroidx/recyclerview/widget/RecyclerView$ViewHolder;I)V
+	public final fun setDrawing (Ljm/droid/lib/smartadapter/interaction/SmartItemTouchCallback$Drawing;)Ljm/droid/lib/smartadapter/interaction/SmartItemTouchCallback;
+}
+
+public abstract interface class jm/droid/lib/smartadapter/interaction/SmartItemTouchCallback$Drawing {
+	public fun clearView (Landroidx/recyclerview/widget/RecyclerView;Landroidx/recyclerview/widget/RecyclerView$ViewHolder;)V
+	public fun onChildDraw (Landroid/graphics/Canvas;Landroidx/recyclerview/widget/RecyclerView;Landroidx/recyclerview/widget/RecyclerView$ViewHolder;FFIZ)V
+	public fun onChildDrawOver (Landroid/graphics/Canvas;Landroidx/recyclerview/widget/RecyclerView;Landroidx/recyclerview/widget/RecyclerView$ViewHolder;FFIZ)V
+	public fun onSelectedChanged (Landroidx/recyclerview/widget/RecyclerView$ViewHolder;I)V
+}
+
+public abstract interface class jm/droid/lib/smartadapter/interaction/SmartItemTouchCallback$Policy {
+	public fun canDrag (Ljava/lang/Object;I)Z
+	public fun canSwipe (Ljava/lang/Object;I)Z
+	public fun onMoved (Ljava/lang/Object;II)V
+	public fun onSwiped (Ljava/lang/Object;II)V
+}
+
+public final class jm/droid/lib/smartadapter/interaction/SmartItemTouchCallback$Policy$AllowAll : jm/droid/lib/smartadapter/interaction/SmartItemTouchCallback$Policy {
+	public static final field INSTANCE Ljm/droid/lib/smartadapter/interaction/SmartItemTouchCallback$Policy$AllowAll;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class jm/droid/lib/smartadapter/interaction/SmartItemTouchCallbackKt {
+	public static final fun attachSmartItemTouchHelper (Landroidx/recyclerview/widget/RecyclerView;Ljm/droid/lib/smartadapter/interaction/SmartItemTouchCallback;)Landroidx/recyclerview/widget/ItemTouchHelper;
+}
+
+public final class jm/droid/lib/smartadapter/interaction/SmartSwipeMenuCallback : androidx/recyclerview/widget/ItemTouchHelper$Callback, androidx/recyclerview/widget/RecyclerView$OnChildAttachStateChangeListener {
+	public fun <init> (Ljm/droid/lib/smartadapter/ISmartAdapter;Ljm/droid/lib/smartadapter/interaction/SmartSwipeMenuCallback$MenuMode;Ljm/droid/lib/smartadapter/interaction/SmartSwipeMenuCallback$ContentViewProvider;Ljm/droid/lib/smartadapter/interaction/SmartSwipeMenuCallback$MenuContainerProvider;Ljm/droid/lib/smartadapter/interaction/SmartSwipeMenuCallback$MenuProvider;Ljm/droid/lib/smartadapter/interaction/SmartSwipeMenuCallback$MenuActionListener;ILjm/droid/lib/smartadapter/interaction/SmartSwipeMenuCallback$Policy;FJ)V
+	public synthetic fun <init> (Ljm/droid/lib/smartadapter/ISmartAdapter;Ljm/droid/lib/smartadapter/interaction/SmartSwipeMenuCallback$MenuMode;Ljm/droid/lib/smartadapter/interaction/SmartSwipeMenuCallback$ContentViewProvider;Ljm/droid/lib/smartadapter/interaction/SmartSwipeMenuCallback$MenuContainerProvider;Ljm/droid/lib/smartadapter/interaction/SmartSwipeMenuCallback$MenuProvider;Ljm/droid/lib/smartadapter/interaction/SmartSwipeMenuCallback$MenuActionListener;ILjm/droid/lib/smartadapter/interaction/SmartSwipeMenuCallback$Policy;FJILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public fun <init> (Ljm/droid/lib/smartadapter/SmartAdapterHost;Ljm/droid/lib/smartadapter/interaction/SmartSwipeMenuCallback$MenuMode;Ljm/droid/lib/smartadapter/interaction/SmartSwipeMenuCallback$ContentViewProvider;Ljm/droid/lib/smartadapter/interaction/SmartSwipeMenuCallback$MenuContainerProvider;Ljm/droid/lib/smartadapter/interaction/SmartSwipeMenuCallback$MenuProvider;Ljm/droid/lib/smartadapter/interaction/SmartSwipeMenuCallback$MenuActionListener;ILjm/droid/lib/smartadapter/interaction/SmartSwipeMenuCallback$Policy;FJ)V
+	public synthetic fun <init> (Ljm/droid/lib/smartadapter/SmartAdapterHost;Ljm/droid/lib/smartadapter/interaction/SmartSwipeMenuCallback$MenuMode;Ljm/droid/lib/smartadapter/interaction/SmartSwipeMenuCallback$ContentViewProvider;Ljm/droid/lib/smartadapter/interaction/SmartSwipeMenuCallback$MenuContainerProvider;Ljm/droid/lib/smartadapter/interaction/SmartSwipeMenuCallback$MenuProvider;Ljm/droid/lib/smartadapter/interaction/SmartSwipeMenuCallback$MenuActionListener;ILjm/droid/lib/smartadapter/interaction/SmartSwipeMenuCallback$Policy;FJILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public fun clearView (Landroidx/recyclerview/widget/RecyclerView;Landroidx/recyclerview/widget/RecyclerView$ViewHolder;)V
+	public final fun closeOpenMenu (Z)Z
+	public static synthetic fun closeOpenMenu$default (Ljm/droid/lib/smartadapter/interaction/SmartSwipeMenuCallback;ZILjava/lang/Object;)Z
+	public final fun detach ()V
+	public fun getMovementFlags (Landroidx/recyclerview/widget/RecyclerView;Landroidx/recyclerview/widget/RecyclerView$ViewHolder;)I
+	public fun getSwipeEscapeVelocity (F)F
+	public fun getSwipeThreshold (Landroidx/recyclerview/widget/RecyclerView$ViewHolder;)F
+	public fun getSwipeVelocityThreshold (F)F
+	public fun onChildDraw (Landroid/graphics/Canvas;Landroidx/recyclerview/widget/RecyclerView;Landroidx/recyclerview/widget/RecyclerView$ViewHolder;FFIZ)V
+	public fun onChildViewAttachedToWindow (Landroid/view/View;)V
+	public fun onChildViewDetachedFromWindow (Landroid/view/View;)V
+	public fun onMove (Landroidx/recyclerview/widget/RecyclerView;Landroidx/recyclerview/widget/RecyclerView$ViewHolder;Landroidx/recyclerview/widget/RecyclerView$ViewHolder;)Z
+	public fun onSelectedChanged (Landroidx/recyclerview/widget/RecyclerView$ViewHolder;I)V
+	public fun onSwiped (Landroidx/recyclerview/widget/RecyclerView$ViewHolder;I)V
+}
+
+public abstract interface class jm/droid/lib/smartadapter/interaction/SmartSwipeMenuCallback$ContentViewProvider {
+	public abstract fun contentView (Landroidx/recyclerview/widget/RecyclerView$ViewHolder;)Landroid/view/View;
+}
+
+public final class jm/droid/lib/smartadapter/interaction/SmartSwipeMenuCallback$FixedMenu : jm/droid/lib/smartadapter/interaction/SmartSwipeMenuCallback$MenuMode {
+	public static final field INSTANCE Ljm/droid/lib/smartadapter/interaction/SmartSwipeMenuCallback$FixedMenu;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public abstract interface class jm/droid/lib/smartadapter/interaction/SmartSwipeMenuCallback$MenuActionDispatcher {
+	public fun dispatch (I)V
+	public abstract fun dispatch (IZ)V
+}
+
+public abstract interface class jm/droid/lib/smartadapter/interaction/SmartSwipeMenuCallback$MenuActionListener {
+	public abstract fun onMenuAction (Ljava/lang/Object;III)V
+}
+
+public abstract interface class jm/droid/lib/smartadapter/interaction/SmartSwipeMenuCallback$MenuContainerProvider {
+	public abstract fun menuContainer (Landroidx/recyclerview/widget/RecyclerView$ViewHolder;)Landroid/view/ViewGroup;
+}
+
+public abstract interface class jm/droid/lib/smartadapter/interaction/SmartSwipeMenuCallback$MenuMode {
+}
+
+public abstract interface class jm/droid/lib/smartadapter/interaction/SmartSwipeMenuCallback$MenuProvider {
+	public fun bind (Landroid/view/View;Ljava/lang/Object;I)V
+	public abstract fun create (Landroid/view/ViewGroup;Ljm/droid/lib/smartadapter/interaction/SmartSwipeMenuCallback$MenuActionDispatcher;)Landroid/view/View;
+	public abstract fun menuWidth (Landroid/view/View;Landroidx/recyclerview/widget/RecyclerView$ViewHolder;I)F
+	public fun unbind (Landroid/view/View;)V
+}
+
+public abstract interface class jm/droid/lib/smartadapter/interaction/SmartSwipeMenuCallback$Policy {
+	public fun canOpen (Ljava/lang/Object;I)Z
+	public fun onClosed (Ljava/lang/Object;I)V
+	public fun onOpened (Ljava/lang/Object;II)V
+}
+
+public final class jm/droid/lib/smartadapter/interaction/SmartSwipeMenuCallback$Policy$AllowAll : jm/droid/lib/smartadapter/interaction/SmartSwipeMenuCallback$Policy {
+	public static final field INSTANCE Ljm/droid/lib/smartadapter/interaction/SmartSwipeMenuCallback$Policy$AllowAll;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class jm/droid/lib/smartadapter/interaction/SmartSwipeMenuCallback$SlidingMenu : jm/droid/lib/smartadapter/interaction/SmartSwipeMenuCallback$MenuMode {
+	public static final field INSTANCE Ljm/droid/lib/smartadapter/interaction/SmartSwipeMenuCallback$SlidingMenu;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class jm/droid/lib/smartadapter/interaction/SmartSwipeMenuCallbackKt {
+	public static final fun attachSmartSwipeMenu (Landroidx/recyclerview/widget/RecyclerView;Ljm/droid/lib/smartadapter/interaction/SmartSwipeMenuCallback;)Landroidx/recyclerview/widget/ItemTouchHelper;
+}
+

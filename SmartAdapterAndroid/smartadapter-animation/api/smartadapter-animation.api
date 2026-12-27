@@ -1,0 +1,39 @@
+public abstract interface class jm/droid/lib/smartadapter/animation/SmartItemAnimation {
+	public abstract fun createAnimators (Landroid/view/View;)Ljava/util/List;
+}
+
+public final class jm/droid/lib/smartadapter/animation/SmartItemAnimationController : androidx/recyclerview/widget/RecyclerView$OnChildAttachStateChangeListener {
+	public static final field MAX_STAGGERED_POSITION I
+	public fun <init> (Landroidx/recyclerview/widget/RecyclerView;Ljm/droid/lib/smartadapter/animation/SmartItemAnimation;JJZLandroid/animation/TimeInterpolator;)V
+	public synthetic fun <init> (Landroidx/recyclerview/widget/RecyclerView;Ljm/droid/lib/smartadapter/animation/SmartItemAnimation;JJZLandroid/animation/TimeInterpolator;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun detach ()V
+	public fun onChildViewAttachedToWindow (Landroid/view/View;)V
+	public fun onChildViewDetachedFromWindow (Landroid/view/View;)V
+	public final fun reset ()V
+	public final fun reset (Z)V
+	public static synthetic fun reset$default (Ljm/droid/lib/smartadapter/animation/SmartItemAnimationController;ZILjava/lang/Object;)V
+}
+
+public final class jm/droid/lib/smartadapter/animation/SmartItemAnimationControllerKt {
+	public static final fun installItemAnimation (Landroidx/recyclerview/widget/RecyclerView;Ljm/droid/lib/smartadapter/animation/SmartItemAnimation;)Ljm/droid/lib/smartadapter/animation/SmartItemAnimationController;
+	public static final fun installItemAnimation (Landroidx/recyclerview/widget/RecyclerView;Ljm/droid/lib/smartadapter/animation/SmartItemAnimation;J)Ljm/droid/lib/smartadapter/animation/SmartItemAnimationController;
+	public static final fun installItemAnimation (Landroidx/recyclerview/widget/RecyclerView;Ljm/droid/lib/smartadapter/animation/SmartItemAnimation;JJ)Ljm/droid/lib/smartadapter/animation/SmartItemAnimationController;
+	public static final fun installItemAnimation (Landroidx/recyclerview/widget/RecyclerView;Ljm/droid/lib/smartadapter/animation/SmartItemAnimation;JJZ)Ljm/droid/lib/smartadapter/animation/SmartItemAnimationController;
+	public static final fun installItemAnimation (Landroidx/recyclerview/widget/RecyclerView;Ljm/droid/lib/smartadapter/animation/SmartItemAnimation;JJZLandroid/animation/TimeInterpolator;)Ljm/droid/lib/smartadapter/animation/SmartItemAnimationController;
+	public static synthetic fun installItemAnimation$default (Landroidx/recyclerview/widget/RecyclerView;Ljm/droid/lib/smartadapter/animation/SmartItemAnimation;JJZLandroid/animation/TimeInterpolator;ILjava/lang/Object;)Ljm/droid/lib/smartadapter/animation/SmartItemAnimationController;
+}
+
+public final class jm/droid/lib/smartadapter/animation/SmartItemAnimations {
+	public static final field INSTANCE Ljm/droid/lib/smartadapter/animation/SmartItemAnimations;
+	public static final fun fadeIn ()Ljm/droid/lib/smartadapter/animation/SmartItemAnimation;
+	public static final fun scaleIn ()Ljm/droid/lib/smartadapter/animation/SmartItemAnimation;
+	public static final fun scaleIn (F)Ljm/droid/lib/smartadapter/animation/SmartItemAnimation;
+	public static synthetic fun scaleIn$default (FILjava/lang/Object;)Ljm/droid/lib/smartadapter/animation/SmartItemAnimation;
+	public static final fun slideFromBottom ()Ljm/droid/lib/smartadapter/animation/SmartItemAnimation;
+	public static final fun slideFromBottom (F)Ljm/droid/lib/smartadapter/animation/SmartItemAnimation;
+	public static synthetic fun slideFromBottom$default (FILjava/lang/Object;)Ljm/droid/lib/smartadapter/animation/SmartItemAnimation;
+	public static final fun slideFromStart ()Ljm/droid/lib/smartadapter/animation/SmartItemAnimation;
+	public static final fun slideFromStart (F)Ljm/droid/lib/smartadapter/animation/SmartItemAnimation;
+	public static synthetic fun slideFromStart$default (FILjava/lang/Object;)Ljm/droid/lib/smartadapter/animation/SmartItemAnimation;
+}
+

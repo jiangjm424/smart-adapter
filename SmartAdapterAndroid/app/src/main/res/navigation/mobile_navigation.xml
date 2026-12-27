@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+   * Copyright 2026 The Jmdroid Project
+
+     Licensed under the Apache License, Version 2.0 (the "License");
+     you may not use this file except in compliance with the License.
+     You may obtain a copy of the License at
+
+          http://www.apache.org/licenses/LICENSE-2.0
+
+     Unless required by applicable law or agreed to in writing, software
+     distributed under the License is distributed on an "AS IS" BASIS,
+     WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+     See the License for the specific language governing permissions and
+     limitations under the License.
+-->
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mobile_navigation2"
+    app:startDestination="@+id/nav_single_type">
+
+    <fragment
+        android:id="@+id/nav_single_type"
+        android:name="jm.droid.sample.smartcard.ui.core.SingleTypeFragment"
+        android:label="@string/menu_single_type"
+        tools:layout="@layout/fragment_demo_list" />
+
+    <fragment
+        android:id="@+id/nav_single_type_paging"
+        android:name="jm.droid.sample.smartcard.ui.core.SingleTypePagingFragment"
+        android:label="@string/menu_single_type_paging"
+        tools:layout="@layout/fragment_demo_list" />
+
+    <fragment
+        android:id="@+id/nav_core_basics"
+        android:name="jm.droid.sample.smartcard.ui.core.CoreBasicsFragment"
+        android:label="@string/menu_core_basics"
+        tools:layout="@layout/fragment_demo_list" />
+
+    <fragment
+        android:id="@+id/nav_diff"
+        android:name="jm.droid.sample.smartcard.ui.diff.DiffFragment"
+        android:label="@string/menu_diff"
+        tools:layout="@layout/fragment_demo_list" />
+
+    <fragment
+        android:id="@+id/nav_paging"
+        android:name="jm.droid.sample.smartcard.ui.paging.PagingFragment"
+        android:label="@string/menu_paging"
+        tools:layout="@layout/fragment_demo_list" />
+
+    <fragment
+        android:id="@+id/nav_header_footer"
+        android:name="jm.droid.sample.smartcard.ui.headerfooter.HeaderFooterFragment"
+        android:label="@string/menu_header_footer"
+        tools:layout="@layout/fragment_demo_list" />
+
+    <fragment
+        android:id="@+id/nav_sticky_header"
+        android:name="jm.droid.sample.smartcard.ui.core.StickyHeaderFragment"
+        android:label="@string/menu_sticky_header"
+        tools:layout="@layout/fragment_demo_list" />
+
+    <fragment
+        android:id="@+id/nav_states"
+        android:name="jm.droid.sample.smartcard.ui.states.StatesFragment"
+        android:label="@string/menu_states"
+        tools:layout="@layout/fragment_demo_list" />
+
+    <fragment
+        android:id="@+id/nav_interaction"
+        android:name="jm.droid.sample.smartcard.ui.interaction.InteractionFragment"
+        android:label="@string/menu_interaction"
+        tools:layout="@layout/fragment_demo_list" />
+
+    <fragment
+        android:id="@+id/nav_tree"
+        android:name="jm.droid.sample.smartcard.ui.gallery.GalleryFragment"
+        android:label="@string/menu_tree_direct"
+        tools:layout="@layout/fragment_demo_list" />
+
+    <fragment
+        android:id="@+id/nav_grouped_tree"
+        android:name="jm.droid.sample.smartcard.ui.gallery.GroupedGalleryFragment"
+        android:label="@string/menu_tree_grouped"
+        tools:layout="@layout/fragment_demo_list" />
+
+    <fragment
+        android:id="@+id/nav_templates"
+        android:name="jm.droid.sample.smartcard.ui.slideshow.SlideshowFragment"
+        android:label="@string/menu_templates"
+        tools:layout="@layout/fragment_demo_list" />
+
+    <fragment
+        android:id="@+id/nav_selection"
+        android:name="jm.droid.sample.smartcard.ui.selection.SelectionFragment"
+        android:label="@string/menu_selection"
+        tools:layout="@layout/fragment_demo_list" />
+
+    <fragment
+        android:id="@+id/nav_decoration"
+        android:name="jm.droid.sample.smartcard.ui.decoration.DecorationFragment"
+        android:label="@string/menu_decoration"
+        tools:layout="@layout/fragment_demo_list" />
+
+    <fragment
+        android:id="@+id/nav_animation"
+        android:name="jm.droid.sample.smartcard.ui.animation.AnimationFragment"
+        android:label="@string/menu_animation"
+        tools:layout="@layout/fragment_demo_list" />
+
+    <fragment
+        android:id="@+id/nav_swipe_menu"
+        android:name="jm.droid.sample.smartcard.ui.swipemenu.SwipeMenuFragment"
+        android:label="@string/menu_swipe_menu"
+        tools:layout="@layout/fragment_demo_list" />
+
+    <fragment
+        android:id="@+id/nav_dynamic_home"
+        android:name="jm.droid.sample.smartcard.ui.dynamichome.DynamicHomeFragment"
+        android:label="@string/menu_dynamic_home"
+        tools:layout="@layout/fragment_demo_list" />
+
+    <fragment
+        android:id="@+id/nav_batch_management"
+        android:name="jm.droid.sample.smartcard.ui.batchmanagement.BatchManagementFragment"
+        android:label="@string/menu_batch_management"
+        tools:layout="@layout/fragment_demo_list" />
+
+    <fragment
+        android:id="@+id/nav_sticky_grid"
+        android:name="jm.droid.sample.smartcard.ui.stickygrid.StickyGridFragment"
+        android:label="@string/menu_sticky_grid"
+        tools:layout="@layout/fragment_demo_list" />
+
+    <fragment
+        android:id="@+id/nav_comment_tree"
+        android:name="jm.droid.sample.smartcard.ui.commenttree.CommentTreeFragment"
+        android:label="@string/menu_comment_tree"
+        tools:layout="@layout/fragment_demo_list" />
+</navigation>

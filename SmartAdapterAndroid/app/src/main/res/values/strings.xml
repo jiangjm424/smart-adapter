@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+   * Copyright 2023 The Jmdroid Project
+
+     Licensed under the Apache License, Version 2.0 (the "License");
+     you may not use this file except in compliance with the License.
+     You may obtain a copy of the License at
+
+          http://www.apache.org/licenses/LICENSE-2.0
+
+     Unless required by applicable law or agreed to in writing, software
+     distributed under the License is distributed on an "AS IS" BASIS,
+     WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+     See the License for the specific language governing permissions and
+     limitations under the License.
+-->
+<resources>
+    <string name="app_name">SmartAdapter</string>
+    <string name="title_home">Home</string>
+    <string name="title_dashboard">Dashboard</string>
+    <string name="title_notifications">Notifications</string>
+    <string name="title_activity_main">SmartAdapter</string>
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+    <string name="nav_header_title">SmartAdapter</string>
+    <string name="nav_header_subtitle">Android View showcase</string>
+    <string name="nav_header_desc">SmartAdapter logo</string>
+    <string name="action_settings">Settings</string>
+
+    <string name="menu_standard_adapter">Standard Adapter</string>
+    <string name="menu_paging_adapter">Paging Adapter</string>
+    <string name="menu_combinations">Combined examples</string>
+    <string name="menu_single_type">Single-style item</string>
+    <string name="menu_single_type_paging">Single-style item</string>
+    <string name="menu_sticky_header">Sticky header</string>
+    <string name="menu_core_basics">Core basics</string>
+    <string name="menu_diff">Diff &amp; mutations</string>
+    <string name="menu_paging">Multi-style, sections &amp; load states</string>
+    <string name="menu_header_footer">Header &amp; footer</string>
+    <string name="menu_states">State cards &amp; empty</string>
+    <string name="menu_interaction">Drag &amp; swipe</string>
+    <string name="menu_tree_direct">Direct expandable tree</string>
+    <string name="menu_tree_grouped">Grouped expandable tree</string>
+    <string name="menu_templates">Server templates</string>
+    <string name="menu_selection">Selection</string>
+    <string name="menu_decoration">Unified spacing</string>
+    <string name="menu_animation">Entry animation</string>
+    <string name="menu_swipe_menu">Swipe drawing &amp; menu</string>
+    <string name="menu_dynamic_home">Server-driven home</string>
+    <string name="menu_batch_management">Paging interactions</string>
+    <string name="menu_sticky_grid">Sticky grid catalog</string>
+    <string name="menu_comment_tree">Comment tree</string>
+    <string name="demo_single_type_description">One item style registered with one Delegate. Start here for the smallest SmartAdapter setup.</string>
+    <string name="demo_single_type_paging_description">The same single item style backed by Paging 3. Scroll to load more rows.</string>
+    <string name="demo_single_type_status">Items: %1$d</string>
+    <string name="demo_single_type_paging_status">%1$s · Loaded items: %2$d</string>
+    <string name="demo_sticky_header_description">Scroll through multiple sections to see each section header stay attached to the top of the list.</string>
+    <string name="demo_sticky_header_status">Scroll the list to observe sticky section headers.</string>
+    <string name="demo_core_description">A multi-style list where each model type selects its own card. Tap a SimpleItem to receive a typed event.</string>
+    <string name="demo_diff_description">Use immutable snapshots to demonstrate payload updates and body mutation APIs.</string>
+    <string name="demo_paging_description">Server-mock pages drive a multi-style PagingData list through the same generated delegates. It also demonstrates headers, footers, sticky sections, load states and retry.</string>
+    <string name="demo_paging_status">%1$s · %2$d items · %3$d sections</string>
+    <string name="demo_header_footer_description">Headers and footers are managed independently from body data. Use the controls to add or remove either section.</string>
+    <string name="demo_states_description">The first request fails through server-mock and shows a retry card. Loading and empty states can also be inspected.</string>
+    <string name="demo_interaction_description">Long-press to reorder. Swipe permitted rows to remove them. Locked rows reject both gestures.</string>
+    <string name="demo_tree_description">Each node is an independent card. Tap parent rows or use the controls to expand and collapse nested data.</string>
+    <string name="demo_grouped_tree_description">Each root and its visible descendants share one background while remaining independently recycled.</string>
+    <string name="demo_templates_description">Responses are fetched through Retrofit from the local server-mock endpoint, then parsed by the generated multi-module registry.</string>
+    <string name="demo_selection_description">Tap rows to select them. Selection mode, select all, invert, exit and the live count are owned by SmartSelectionController.</string>
+    <string name="demo_decoration_description">The same divider and spacing policy is retained while switching between linear, grid and staggered layouts.</string>
+    <string name="demo_animation_description">Switch the strategy applied when rows enter the viewport. Replay resets the visible stable-ID items.</string>
+    <string name="demo_swipe_menu_description">Switch between custom canvas drawing with swipe-to-dismiss and a persistent action menu that translates only row content.</string>
+    <string name="demo_dynamic_home_description">A mixed home feed whose initial, updated, empty and invalid responses all come from server-mock.</string>
+    <string name="demo_batch_management_description">Paging reuses the regular selection, move, swipe-menu and expansion APIs. Tap to select, use Expand or Collapse, swipe left to delete, or switch to Sort mode and long-press to drag.</string>
+    <string name="demo_sticky_grid_description">A two-column catalog with full-span header, footer and section cards. Category sections remain sticky.</string>
+    <string name="demo_comment_tree_description">Root comments and nested replies use different cards. Refresh keeps expansion for nodes that still exist.</string>
+    <string name="demo_core_status">Tap a SimpleItem to receive a typed event.</string>
+    <string name="demo_diff_status">%1$s · Body size: %2$d</string>
+    <string name="demo_header_footer_status">Headers: %1$d · Body: %2$d · Footers: %3$d</string>
+    <string name="demo_tree_status">Visible nodes: %1$d · tap a parent row to toggle</string>
+    <string name="demo_interaction_moved">Moved %1$s from %2$d to %3$d</string>
+    <string name="demo_interaction_removed">Removed %1$s · Remaining: %2$d</string>
+    <string name="demo_interaction_initial_status">12 body items · every fourth item is locked</string>
+    <string name="demo_templates_requesting">Requesting server-mock endpoint…</string>
+    <string name="demo_templates_success">HTTP response parsed · Models: %1$d</string>
+    <string name="demo_requesting">Requesting server-mock endpoint…</string>
+    <string name="demo_selection_status">Selection mode: %1$s · Selected: %2$d / %3$d</string>
+    <string name="demo_decoration_status">Layout: %1$s · Items: %2$d</string>
+    <string name="demo_animation_status">Strategy: %1$s · Items: %2$d</string>
+    <string name="demo_swipe_drawing_status">Mode: custom drawing · swipe either direction to remove</string>
+    <string name="demo_swipe_fixed_menu_status">Mode: fixed menu · item moves to reveal actions</string>
+    <string name="demo_swipe_sliding_menu_status">Mode: sliding menu · actions cover the fixed item</string>
+    <string name="demo_swipe_menu_opened">Menu opened for %1$s</string>
+    <string name="demo_swipe_more">More selected for %1$s</string>
+    <string name="demo_swipe_removed">Removed %1$s · Remaining: %2$d</string>
+    <string name="demo_dynamic_home_status">Parsed server response · Models: %1$d</string>
+    <string name="demo_batch_management_status">Mode: %1$s · Selected: %2$d / %3$d · Expanded: %4$d</string>
+    <string name="demo_sticky_grid_status">Sections: %1$d · Products: %2$d</string>
+    <string name="demo_comment_tree_status">Threads: %1$d · Visible comments: %2$d</string>
+    <string name="demo_sort_mode">Sort mode</string>
+    <string name="demo_menu_mode">Menu mode</string>
+    <string name="demo_expand">Expand</string>
+    <string name="demo_collapse">Collapse</string>
+    <string name="demo_selected_mark">✓</string>
+    <string name="demo_comment_likes">♥ %1$d</string>
+    <string name="demo_comment_replies">%1$d replies</string>
+    <string name="demo_more">More</string>
+    <string name="demo_delete">Delete</string>
+    <string name="demo_state_loading_status">State: Loading</string>
+    <string name="demo_state_empty_status">State: Empty</string>
+    <string name="demo_state_error_status">State: Error · tap the error row to retry</string>
+    <string name="demo_state_content_status">State: Content · Body size: %1$d</string>
+    <string name="demo_no_content">No content</string>
+    <string name="demo_loading">Loading…</string>
+    <string name="demo_load_failed">Load failed. Tap to retry.</string>
+</resources>

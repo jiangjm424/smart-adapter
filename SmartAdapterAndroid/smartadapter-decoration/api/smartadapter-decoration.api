@@ -1,0 +1,13 @@
+public final class jm/droid/lib/smartadapter/decoration/SmartItemDecoration : androidx/recyclerview/widget/RecyclerView$ItemDecoration {
+	public fun <init> ()V
+	public fun <init> (IILandroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;Z)V
+	public synthetic fun <init> (IILandroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;ZILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public fun getItemOffsets (Landroid/graphics/Rect;Landroid/view/View;Landroidx/recyclerview/widget/RecyclerView;Landroidx/recyclerview/widget/RecyclerView$State;)V
+	public fun onDraw (Landroid/graphics/Canvas;Landroidx/recyclerview/widget/RecyclerView;Landroidx/recyclerview/widget/RecyclerView$State;)V
+}
+
+public final class jm/droid/lib/smartadapter/decoration/SmartItemDecorationKt {
+	public static final fun addSmartItemDecoration (Landroidx/recyclerview/widget/RecyclerView;IILandroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;Z)Ljm/droid/lib/smartadapter/decoration/SmartItemDecoration;
+	public static synthetic fun addSmartItemDecoration$default (Landroidx/recyclerview/widget/RecyclerView;IILandroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;ZILjava/lang/Object;)Ljm/droid/lib/smartadapter/decoration/SmartItemDecoration;
+}
+

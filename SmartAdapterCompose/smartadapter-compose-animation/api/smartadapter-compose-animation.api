@@ -1,0 +1,20 @@
+public final class jm/droid/lib/smartadapter/compose/animation/SmartItemAnimation : java/lang/Enum {
+	public static final field FadeIn Ljm/droid/lib/smartadapter/compose/animation/SmartItemAnimation;
+	public static final field ScaleIn Ljm/droid/lib/smartadapter/compose/animation/SmartItemAnimation;
+	public static final field SlideFromBottom Ljm/droid/lib/smartadapter/compose/animation/SmartItemAnimation;
+	public static fun getEntries ()Lkotlin/enums/EnumEntries;
+	public static fun valueOf (Ljava/lang/String;)Ljm/droid/lib/smartadapter/compose/animation/SmartItemAnimation;
+	public static fun values ()[Ljm/droid/lib/smartadapter/compose/animation/SmartItemAnimation;
+}
+
+public final class jm/droid/lib/smartadapter/compose/animation/SmartItemAnimationKt {
+	public static final fun rememberSmartItemAnimationExtension (Ljm/droid/lib/smartadapter/compose/animation/SmartItemAnimationState;Ljm/droid/lib/smartadapter/compose/animation/SmartItemAnimation;IIILandroidx/compose/runtime/Composer;II)Ljm/droid/lib/smartadapter/compose/SmartComposeItemExtension;
+	public static final fun rememberSmartItemAnimationState (Landroidx/compose/runtime/Composer;I)Ljm/droid/lib/smartadapter/compose/animation/SmartItemAnimationState;
+}
+
+public final class jm/droid/lib/smartadapter/compose/animation/SmartItemAnimationState {
+	public static final field $stable I
+	public final fun markAnimated (Ljava/lang/Iterable;)V
+	public final fun replay ()V
+}
+

@@ -1,0 +1,271 @@
+public final class jm/droid/lib/model/BatchManagementDataType {
+	public static final field INSTANCE Ljm/droid/lib/model/BatchManagementDataType;
+	public static final field ITEM I
+}
+
+public final class jm/droid/lib/model/CommentNode {
+	public fun <init> (ILjava/lang/String;Ljava/lang/String;ILjava/util/List;)V
+	public synthetic fun <init> (ILjava/lang/String;Ljava/lang/String;ILjava/util/List;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()I
+	public final fun component2 ()Ljava/lang/String;
+	public final fun component3 ()Ljava/lang/String;
+	public final fun component4 ()I
+	public final fun component5 ()Ljava/util/List;
+	public final fun copy (ILjava/lang/String;Ljava/lang/String;ILjava/util/List;)Ljm/droid/lib/model/CommentNode;
+	public static synthetic fun copy$default (Ljm/droid/lib/model/CommentNode;ILjava/lang/String;Ljava/lang/String;ILjava/util/List;ILjava/lang/Object;)Ljm/droid/lib/model/CommentNode;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getAuthor ()Ljava/lang/String;
+	public final fun getChildren ()Ljava/util/List;
+	public final fun getKey ()I
+	public final fun getLikes ()I
+	public final fun getMessage ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class jm/droid/lib/model/CommentNodeParser : jm/droid/lib/smartadapter/parser/DataParser {
+	public static final field INSTANCE Ljm/droid/lib/model/CommentNodeParser;
+	public synthetic fun parse (Ljava/lang/Object;)Ljava/lang/Object;
+	public fun parse (Ljava/lang/Object;)Ljm/droid/lib/model/CommentNode;
+}
+
+public final class jm/droid/lib/model/CommentTreeDataType {
+	public static final field INSTANCE Ljm/droid/lib/model/CommentTreeDataType;
+	public static final field NODE I
+}
+
+public final class jm/droid/lib/model/DemoDataType {
+	public static final field FEATURE I
+	public static final field FOOTER I
+	public static final field HEADER I
+	public static final field INSTANCE Ljm/droid/lib/model/DemoDataType;
+	public static final field SECTION I
+	public static final field SIMPLE_ITEM I
+	public static final field TREE_NODE I
+}
+
+public final class jm/droid/lib/model/DemoTreeNode {
+	public fun <init> (ILjava/lang/String;Ljava/util/List;)V
+	public synthetic fun <init> (ILjava/lang/String;Ljava/util/List;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()I
+	public final fun component2 ()Ljava/lang/String;
+	public final fun component3 ()Ljava/util/List;
+	public final fun copy (ILjava/lang/String;Ljava/util/List;)Ljm/droid/lib/model/DemoTreeNode;
+	public static synthetic fun copy$default (Ljm/droid/lib/model/DemoTreeNode;ILjava/lang/String;Ljava/util/List;ILjava/lang/Object;)Ljm/droid/lib/model/DemoTreeNode;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getChildren ()Ljava/util/List;
+	public final fun getKey ()I
+	public final fun getText ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class jm/droid/lib/model/DemoTreeNodeParser : jm/droid/lib/smartadapter/parser/DataParser {
+	public static final field INSTANCE Ljm/droid/lib/model/DemoTreeNodeParser;
+	public synthetic fun parse (Ljava/lang/Object;)Ljava/lang/Object;
+	public fun parse (Ljava/lang/Object;)Ljm/droid/lib/model/DemoTreeNode;
+}
+
+public final class jm/droid/lib/model/GridPageFooter {
+	public fun <init> (ILjava/lang/String;)V
+	public final fun component1 ()I
+	public final fun component2 ()Ljava/lang/String;
+	public final fun copy (ILjava/lang/String;)Ljm/droid/lib/model/GridPageFooter;
+	public static synthetic fun copy$default (Ljm/droid/lib/model/GridPageFooter;ILjava/lang/String;ILjava/lang/Object;)Ljm/droid/lib/model/GridPageFooter;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getId ()I
+	public final fun getText ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class jm/droid/lib/model/GridPageFooterParser : jm/droid/lib/smartadapter/parser/DataParser {
+	public static final field INSTANCE Ljm/droid/lib/model/GridPageFooterParser;
+	public synthetic fun parse (Ljava/lang/Object;)Ljava/lang/Object;
+	public fun parse (Ljava/lang/Object;)Ljm/droid/lib/model/GridPageFooter;
+}
+
+public final class jm/droid/lib/model/GridPageHeader {
+	public fun <init> (ILjava/lang/String;Ljava/lang/String;)V
+	public final fun component1 ()I
+	public final fun component2 ()Ljava/lang/String;
+	public final fun component3 ()Ljava/lang/String;
+	public final fun copy (ILjava/lang/String;Ljava/lang/String;)Ljm/droid/lib/model/GridPageHeader;
+	public static synthetic fun copy$default (Ljm/droid/lib/model/GridPageHeader;ILjava/lang/String;Ljava/lang/String;ILjava/lang/Object;)Ljm/droid/lib/model/GridPageHeader;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getId ()I
+	public final fun getSubtitle ()Ljava/lang/String;
+	public final fun getTitle ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class jm/droid/lib/model/GridPageHeaderParser : jm/droid/lib/smartadapter/parser/DataParser {
+	public static final field INSTANCE Ljm/droid/lib/model/GridPageHeaderParser;
+	public synthetic fun parse (Ljava/lang/Object;)Ljava/lang/Object;
+	public fun parse (Ljava/lang/Object;)Ljm/droid/lib/model/GridPageHeader;
+}
+
+public final class jm/droid/lib/model/GridProduct {
+	public fun <init> (ILjava/lang/String;Ljava/lang/String;)V
+	public final fun component1 ()I
+	public final fun component2 ()Ljava/lang/String;
+	public final fun component3 ()Ljava/lang/String;
+	public final fun copy (ILjava/lang/String;Ljava/lang/String;)Ljm/droid/lib/model/GridProduct;
+	public static synthetic fun copy$default (Ljm/droid/lib/model/GridProduct;ILjava/lang/String;Ljava/lang/String;ILjava/lang/Object;)Ljm/droid/lib/model/GridProduct;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getId ()I
+	public final fun getPrice ()Ljava/lang/String;
+	public final fun getTitle ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class jm/droid/lib/model/GridProductParser : jm/droid/lib/smartadapter/parser/DataParser {
+	public static final field INSTANCE Ljm/droid/lib/model/GridProductParser;
+	public synthetic fun parse (Ljava/lang/Object;)Ljava/lang/Object;
+	public fun parse (Ljava/lang/Object;)Ljm/droid/lib/model/GridProduct;
+}
+
+public final class jm/droid/lib/model/GridSection {
+	public fun <init> (ILjava/lang/String;)V
+	public final fun component1 ()I
+	public final fun component2 ()Ljava/lang/String;
+	public final fun copy (ILjava/lang/String;)Ljm/droid/lib/model/GridSection;
+	public static synthetic fun copy$default (Ljm/droid/lib/model/GridSection;ILjava/lang/String;ILjava/lang/Object;)Ljm/droid/lib/model/GridSection;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getId ()I
+	public final fun getTitle ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class jm/droid/lib/model/GridSectionParser : jm/droid/lib/smartadapter/parser/DataParser {
+	public static final field INSTANCE Ljm/droid/lib/model/GridSectionParser;
+	public synthetic fun parse (Ljava/lang/Object;)Ljava/lang/Object;
+	public fun parse (Ljava/lang/Object;)Ljm/droid/lib/model/GridSection;
+}
+
+public final class jm/droid/lib/model/HomeArticle {
+	public fun <init> (ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+	public final fun component1 ()I
+	public final fun component2 ()Ljava/lang/String;
+	public final fun component3 ()Ljava/lang/String;
+	public final fun component4 ()Ljava/lang/String;
+	public final fun copy (ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljm/droid/lib/model/HomeArticle;
+	public static synthetic fun copy$default (Ljm/droid/lib/model/HomeArticle;ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;ILjava/lang/Object;)Ljm/droid/lib/model/HomeArticle;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getCategory ()Ljava/lang/String;
+	public final fun getId ()I
+	public final fun getSummary ()Ljava/lang/String;
+	public final fun getTitle ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class jm/droid/lib/model/HomeArticleParser : jm/droid/lib/smartadapter/parser/DataParser {
+	public static final field INSTANCE Ljm/droid/lib/model/HomeArticleParser;
+	public synthetic fun parse (Ljava/lang/Object;)Ljava/lang/Object;
+	public fun parse (Ljava/lang/Object;)Ljm/droid/lib/model/HomeArticle;
+}
+
+public final class jm/droid/lib/model/HomeHero {
+	public fun <init> (ILjava/lang/String;Ljava/lang/String;)V
+	public final fun component1 ()I
+	public final fun component2 ()Ljava/lang/String;
+	public final fun component3 ()Ljava/lang/String;
+	public final fun copy (ILjava/lang/String;Ljava/lang/String;)Ljm/droid/lib/model/HomeHero;
+	public static synthetic fun copy$default (Ljm/droid/lib/model/HomeHero;ILjava/lang/String;Ljava/lang/String;ILjava/lang/Object;)Ljm/droid/lib/model/HomeHero;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getId ()I
+	public final fun getSubtitle ()Ljava/lang/String;
+	public final fun getTitle ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class jm/droid/lib/model/HomeHeroParser : jm/droid/lib/smartadapter/parser/DataParser {
+	public static final field INSTANCE Ljm/droid/lib/model/HomeHeroParser;
+	public synthetic fun parse (Ljava/lang/Object;)Ljava/lang/Object;
+	public fun parse (Ljava/lang/Object;)Ljm/droid/lib/model/HomeHero;
+}
+
+public final class jm/droid/lib/model/HomeNotice {
+	public fun <init> (ILjava/lang/String;)V
+	public final fun component1 ()I
+	public final fun component2 ()Ljava/lang/String;
+	public final fun copy (ILjava/lang/String;)Ljm/droid/lib/model/HomeNotice;
+	public static synthetic fun copy$default (Ljm/droid/lib/model/HomeNotice;ILjava/lang/String;ILjava/lang/Object;)Ljm/droid/lib/model/HomeNotice;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getId ()I
+	public final fun getText ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class jm/droid/lib/model/HomeNoticeParser : jm/droid/lib/smartadapter/parser/DataParser {
+	public static final field INSTANCE Ljm/droid/lib/model/HomeNoticeParser;
+	public synthetic fun parse (Ljava/lang/Object;)Ljava/lang/Object;
+	public fun parse (Ljava/lang/Object;)Ljm/droid/lib/model/HomeNotice;
+}
+
+public final class jm/droid/lib/model/ManagedItem {
+	public fun <init> (ILjava/lang/String;Ljava/lang/String;)V
+	public final fun component1 ()I
+	public final fun component2 ()Ljava/lang/String;
+	public final fun component3 ()Ljava/lang/String;
+	public final fun copy (ILjava/lang/String;Ljava/lang/String;)Ljm/droid/lib/model/ManagedItem;
+	public static synthetic fun copy$default (Ljm/droid/lib/model/ManagedItem;ILjava/lang/String;Ljava/lang/String;ILjava/lang/Object;)Ljm/droid/lib/model/ManagedItem;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getDescription ()Ljava/lang/String;
+	public final fun getId ()I
+	public final fun getTitle ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class jm/droid/lib/model/ManagedItemParser : jm/droid/lib/smartadapter/parser/DataParser {
+	public static final field INSTANCE Ljm/droid/lib/model/ManagedItemParser;
+	public synthetic fun parse (Ljava/lang/Object;)Ljava/lang/Object;
+	public fun parse (Ljava/lang/Object;)Ljm/droid/lib/model/ManagedItem;
+}
+
+public final class jm/droid/lib/model/ScenarioDataType {
+	public static final field HOME_ARTICLE I
+	public static final field HOME_HERO I
+	public static final field HOME_NOTICE I
+	public static final field INSTANCE Ljm/droid/lib/model/ScenarioDataType;
+}
+
+public final class jm/droid/lib/model/SimpleItem {
+	public fun <init> (ILjava/lang/String;)V
+	public final fun component1 ()I
+	public final fun component2 ()Ljava/lang/String;
+	public final fun copy (ILjava/lang/String;)Ljm/droid/lib/model/SimpleItem;
+	public static synthetic fun copy$default (Ljm/droid/lib/model/SimpleItem;ILjava/lang/String;ILjava/lang/Object;)Ljm/droid/lib/model/SimpleItem;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getId ()I
+	public final fun getText ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class jm/droid/lib/model/SimpleItemParser : jm/droid/lib/smartadapter/parser/DataParser {
+	public static final field INSTANCE Ljm/droid/lib/model/SimpleItemParser;
+	public synthetic fun parse (Ljava/lang/Object;)Ljava/lang/Object;
+	public fun parse (Ljava/lang/Object;)Ljm/droid/lib/model/SimpleItem;
+}
+
+public final class jm/droid/lib/model/StickyGridDataType {
+	public static final field FOOTER I
+	public static final field HEADER I
+	public static final field INSTANCE Ljm/droid/lib/model/StickyGridDataType;
+	public static final field PRODUCT I
+	public static final field SECTION I
+}
+
+public final class jm/droid/lib/smartadapter/generated/SmartAdapterParserRoot1DB14CFAEF7E : jm/droid/lib/smartadapter/parser/DataParserRegistrar {
+	public fun <init> ()V
+	public fun register (Ljm/droid/lib/smartadapter/parser/DataParserManager$Builder;)V
+}
+

@@ -1,0 +1,31 @@
+public abstract interface class jm/droid/lib/smartadapter/paging/ISmartPagingAdapter : jm/droid/lib/smartadapter/SmartAdapterHost, jm/droid/lib/smartadapter/SmartAdapterItemMutations, jm/droid/lib/smartadapter/SmartAdapterSections {
+	public abstract fun getLoadStateFlow ()Lkotlinx/coroutines/flow/Flow;
+	public abstract fun getOnPagesUpdatedFlow ()Lkotlinx/coroutines/flow/Flow;
+	public abstract fun peek (I)Ljava/lang/Object;
+	public abstract fun refresh ()V
+	public abstract fun retry ()V
+	public abstract fun submitData (Landroidx/lifecycle/Lifecycle;Landroidx/paging/PagingData;)V
+	public abstract fun submitData (Landroidx/paging/PagingData;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+}
+
+public final class jm/droid/lib/smartadapter/paging/PagingPlaceholder {
+	public static final field INSTANCE Ljm/droid/lib/smartadapter/paging/PagingPlaceholder;
+}
+
+public final class jm/droid/lib/smartadapter/paging/SmartPagingAdapterBuilder : jm/droid/lib/smartadapter/SmartAdapterBuilder {
+	public final fun build ()Ljm/droid/lib/smartadapter/paging/ISmartPagingAdapter;
+	public final fun mutationHandler (Ljm/droid/lib/smartadapter/paging/SmartPagingMutationHandler;)Ljm/droid/lib/smartadapter/paging/SmartPagingAdapterBuilder;
+	public final fun placeholder (Ljm/droid/lib/smartadapter/core/ItemViewDelegate;)Ljm/droid/lib/smartadapter/paging/SmartPagingAdapterBuilder;
+}
+
+public final class jm/droid/lib/smartadapter/paging/SmartPagingAdapterBuilderKt {
+	public static final fun pagingEnable (Ljm/droid/lib/smartadapter/ISmartAdapter$Builder;)Ljm/droid/lib/smartadapter/paging/SmartPagingAdapterBuilder;
+}
+
+public abstract interface class jm/droid/lib/smartadapter/paging/SmartPagingMutationHandler {
+	public fun canMove (Ljava/lang/Object;I)Z
+	public fun canRemove (Ljava/lang/Object;I)Z
+	public abstract fun move (Ljava/lang/Object;Ljava/lang/Object;II)Z
+	public abstract fun remove (Ljava/lang/Object;I)Z
+}
+

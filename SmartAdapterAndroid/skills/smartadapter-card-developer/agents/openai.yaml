@@ -1,0 +1,4 @@
+interface:
+  display_name: "SmartAdapter Card Developer"
+  short_description: "创建并接入符合项目约定的 SmartAdapter Card"
+  default_prompt: "Use $smartadapter-card-developer to add a production-ready SmartAdapter card to this Android project."

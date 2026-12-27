@@ -1,0 +1,7 @@
+[versions]
+kotlin = "1.8.20"
+gradle-intellij = "1.13.3"
+
+[plugins]
+kotlin = { id = "org.jetbrains.kotlin.jvm", version.ref = "kotlin" }
+gradle-intellij = { id = "org.jetbrains.intellij", version.ref = "gradle-intellij" }

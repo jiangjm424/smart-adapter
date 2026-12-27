@@ -1,0 +1,94 @@
+public final class jm/droid/lib/servermock/DemoBatchManagement : jm/droid/lib/servermock/DemoResponse {
+	public fun <init> ()V
+}
+
+public final class jm/droid/lib/servermock/DemoCommentTree : jm/droid/lib/servermock/DemoResponse {
+	public fun <init> ()V
+}
+
+public final class jm/droid/lib/servermock/DemoCommentTreeUpdated : jm/droid/lib/servermock/DemoResponse {
+	public fun <init> ()V
+}
+
+public final class jm/droid/lib/servermock/DemoCore : jm/droid/lib/servermock/DemoResponse {
+	public fun <init> ()V
+}
+
+public final class jm/droid/lib/servermock/DemoDiff : jm/droid/lib/servermock/DemoResponse {
+	public fun <init> ()V
+}
+
+public final class jm/droid/lib/servermock/DemoDynamicHome : jm/droid/lib/servermock/DemoResponse {
+	public fun <init> ()V
+}
+
+public final class jm/droid/lib/servermock/DemoDynamicHomeEmpty : jm/droid/lib/servermock/DemoResponse {
+	public fun <init> ()V
+}
+
+public final class jm/droid/lib/servermock/DemoDynamicHomeUpdated : jm/droid/lib/servermock/DemoResponse {
+	public fun <init> ()V
+}
+
+public final class jm/droid/lib/servermock/DemoHeaderFooter : jm/droid/lib/servermock/DemoResponse {
+	public fun <init> ()V
+}
+
+public final class jm/droid/lib/servermock/DemoInteraction : jm/droid/lib/servermock/DemoResponse {
+	public fun <init> ()V
+}
+
+public final class jm/droid/lib/servermock/DemoPaging : jm/droid/lib/mock/server/core/IMockResponse {
+	public fun <init> ()V
+	public fun generateResponse (Lokio/Buffer;Ljm/droid/lib/mock/server/corpus/ICorpus;)Ljm/droid/lib/mock/server/core/MockResponseWrapper;
+}
+
+public final class jm/droid/lib/servermock/DemoPayloadMock {
+	public fun <init> (ILjava/lang/Object;)V
+	public final fun component1 ()I
+	public final fun component2 ()Ljava/lang/Object;
+	public final fun copy (ILjava/lang/Object;)Ljm/droid/lib/servermock/DemoPayloadMock;
+	public static synthetic fun copy$default (Ljm/droid/lib/servermock/DemoPayloadMock;ILjava/lang/Object;ILjava/lang/Object;)Ljm/droid/lib/servermock/DemoPayloadMock;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getData ()Ljava/lang/Object;
+	public final fun getType ()I
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public class jm/droid/lib/servermock/DemoResponse : jm/droid/lib/mock/server/core/IMockResponse {
+	public fun <init> (Ljava/util/List;)V
+	public fun generateResponse (Lokio/Buffer;Ljm/droid/lib/mock/server/corpus/ICorpus;)Ljm/droid/lib/mock/server/core/MockResponseWrapper;
+}
+
+public final class jm/droid/lib/servermock/DemoShowcases : jm/droid/lib/servermock/DemoResponse {
+	public fun <init> ()V
+}
+
+public final class jm/droid/lib/servermock/DemoStates : jm/droid/lib/servermock/DemoResponse {
+	public fun <init> ()V
+}
+
+public final class jm/droid/lib/servermock/DemoStatesFailure : jm/droid/lib/mock/server/core/IMockResponse {
+	public fun <init> ()V
+	public fun generateResponse (Lokio/Buffer;Ljm/droid/lib/mock/server/corpus/ICorpus;)Ljm/droid/lib/mock/server/core/MockResponseWrapper;
+}
+
+public final class jm/droid/lib/servermock/DemoStickyGrid : jm/droid/lib/servermock/DemoResponse {
+	public fun <init> ()V
+}
+
+public final class jm/droid/lib/servermock/DemoTree : jm/droid/lib/servermock/DemoResponse {
+	public fun <init> ()V
+}
+
+public final class jm/droid/lib/servermock/InvalidTemplates : jm/droid/lib/mock/server/core/IMockResponse {
+	public fun <init> ()V
+	public fun generateResponse (Lokio/Buffer;Ljm/droid/lib/mock/server/corpus/ICorpus;)Ljm/droid/lib/mock/server/core/MockResponseWrapper;
+}
+
+public final class jm/droid/lib/servermock/Templates : jm/droid/lib/mock/server/core/IMockResponse {
+	public fun <init> ()V
+	public fun generateResponse (Lokio/Buffer;Ljm/droid/lib/mock/server/corpus/ICorpus;)Ljm/droid/lib/mock/server/core/MockResponseWrapper;
+}
+

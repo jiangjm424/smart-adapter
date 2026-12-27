@@ -1,0 +1,14 @@
+<idea-plugin>
+    <id>io.github.jiangjm424.smartadapter.codegen</id>
+    <name>SmartAdapter Codegen</name>
+    <vendor>Jmdroid</vendor>
+    <description>Generate SmartAdapter cards, data models, parsers, and layouts.</description>
+
+    <depends>com.intellij.modules.platform</depends>
+    <depends>org.jetbrains.android</depends>
+    <depends>com.intellij.modules.java</depends>
+
+    <extensions defaultExtensionNs="com.android.tools.idea.wizard.template">
+        <wizardTemplateProvider implementation="io.github.jiangjm424.smartadapter.codegen.SmartAdapterCodegenTemplateProvider" />
+    </extensions>
+</idea-plugin>

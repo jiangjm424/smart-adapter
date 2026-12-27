@@ -1,0 +1,352 @@
+public final class jm/droid/lib/smartadapter/EmptyCard : jm/droid/lib/smartadapter/core/ViewBindingDelegate {
+	public fun <init> ()V
+	public synthetic fun onBindItem (Landroidx/viewbinding/ViewBinding;ILjava/lang/Object;)V
+	public fun onBindItem (Ljm/droid/lib/smartadapter/databinding/EmptyCardLayoutBinding;ILjm/droid/lib/smartadapter/model/EmptyDataModel;)V
+	public synthetic fun onConfigViewHolder (Landroidx/recyclerview/widget/RecyclerView$ViewHolder;)V
+	public fun onConfigViewHolder (Ljm/droid/lib/smartadapter/core/ViewBindingDelegate$Holder;)V
+	public synthetic fun onCreateViewBinding (Landroid/content/Context;Landroid/view/ViewGroup;)Landroidx/viewbinding/ViewBinding;
+	public fun onCreateViewBinding (Landroid/content/Context;Landroid/view/ViewGroup;)Ljm/droid/lib/smartadapter/databinding/EmptyCardLayoutBinding;
+}
+
+public abstract interface class jm/droid/lib/smartadapter/IDelegateRegistrar {
+	public abstract fun register (Ljm/droid/lib/smartadapter/SmartAdapterDelegateRegistry;)V
+}
+
+public abstract interface class jm/droid/lib/smartadapter/ISmartAdapter : jm/droid/lib/smartadapter/SmartAdapterHost, jm/droid/lib/smartadapter/SmartAdapterMutableData, jm/droid/lib/smartadapter/SmartAdapterSections {
+}
+
+public final class jm/droid/lib/smartadapter/ISmartAdapter$Builder : jm/droid/lib/smartadapter/SmartAdapterBuilder {
+	public static final field Companion Ljm/droid/lib/smartadapter/ISmartAdapter$Builder$Companion;
+	public synthetic fun <init> (Landroid/content/Context;Lkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun build ()Ljm/droid/lib/smartadapter/ISmartAdapter;
+	public final fun emptyDelegate (Ljava/lang/Class;Ljm/droid/lib/smartadapter/core/ItemViewDelegate;)Ljm/droid/lib/smartadapter/ISmartAdapter$Builder;
+	public final fun emptyDelegate (Ljm/droid/lib/smartadapter/core/ItemViewDelegate;)Ljm/droid/lib/smartadapter/ISmartAdapter$Builder;
+	public final fun extensionConfig ()Ljm/droid/lib/smartadapter/SmartAdapterBuilderConfig;
+	public final fun stableIds (Z)Ljm/droid/lib/smartadapter/ISmartAdapter$Builder;
+	public static synthetic fun stableIds$default (Ljm/droid/lib/smartadapter/ISmartAdapter$Builder;ZILjava/lang/Object;)Ljm/droid/lib/smartadapter/ISmartAdapter$Builder;
+	public static final fun with (Landroid/content/Context;)Ljm/droid/lib/smartadapter/ISmartAdapter$Builder;
+}
+
+public final class jm/droid/lib/smartadapter/ISmartAdapter$Builder$Companion {
+	public final fun with (Landroid/content/Context;)Ljm/droid/lib/smartadapter/ISmartAdapter$Builder;
+}
+
+public abstract class jm/droid/lib/smartadapter/SmartAdapterBuilder : jm/droid/lib/smartadapter/SmartAdapterDelegateRegistry {
+	protected fun <init> (Ljm/droid/lib/smartadapter/SmartAdapterBuilderConfig;)V
+	public final fun addCardEventListener (Ljm/droid/lib/smartadapter/core/ItemViewDelegate$OnCardEvent;)Ljm/droid/lib/smartadapter/SmartAdapterBuilder;
+	protected final fun getConfig ()Ljm/droid/lib/smartadapter/SmartAdapterBuilderConfig;
+	public final fun onMissingDelegate (Lkotlin/jvm/functions/Function2;)Ljm/droid/lib/smartadapter/SmartAdapterBuilder;
+	public final fun register (Ljava/lang/Class;Ljm/droid/lib/smartadapter/core/ItemViewDelegate;)Ljm/droid/lib/smartadapter/SmartAdapterBuilder;
+	public fun registerDelegate (Ljava/lang/Class;Ljm/droid/lib/smartadapter/core/ItemViewDelegate;)V
+	public final fun stickyDelegate (Ljava/lang/Class;Ljm/droid/lib/smartadapter/core/ItemViewDelegate;)Ljm/droid/lib/smartadapter/SmartAdapterBuilder;
+}
+
+public final class jm/droid/lib/smartadapter/SmartAdapterBuilderConfig {
+	public fun <init> ()V
+	public final fun applyCardEvent ()V
+	public final fun areStableIdsEnabled ()Z
+	public final fun delegateResolver ()Ljm/droid/lib/smartadapter/SmartAdapterDelegateResolver;
+	public final fun isEmptyDelegateEnabled ()Z
+	public final fun stickyDelegateClass ()Ljava/lang/Class;
+}
+
+public abstract interface annotation class jm/droid/lib/smartadapter/SmartAdapterDelegate : java/lang/annotation/Annotation {
+}
+
+public abstract interface class jm/droid/lib/smartadapter/SmartAdapterDelegateRegistry {
+	public abstract fun registerDelegate (Ljava/lang/Class;Ljm/droid/lib/smartadapter/core/ItemViewDelegate;)V
+}
+
+public abstract interface class jm/droid/lib/smartadapter/SmartAdapterDelegateResolver {
+	public abstract fun delegateAt (I)Ljm/droid/lib/smartadapter/core/ItemViewDelegate;
+	public abstract fun diffCallback ()Landroidx/recyclerview/widget/DiffUtil$ItemCallback;
+	public abstract fun firstIndexOf (Ljava/lang/Class;)I
+	public abstract fun registeredClassNames ()Ljava/lang/String;
+}
+
+public abstract interface class jm/droid/lib/smartadapter/SmartAdapterHost {
+	public fun adapterPositionOf (I)Ljava/lang/Integer;
+	public abstract fun dataPositionOf (I)Ljava/lang/Integer;
+	public abstract fun getAdapter ()Landroidx/recyclerview/widget/RecyclerView$Adapter;
+	public abstract fun getData ()Ljava/util/List;
+	public abstract fun isStickItem (I)Z
+}
+
+public abstract interface class jm/droid/lib/smartadapter/SmartAdapterItemMutations {
+	public fun canMoveData (Ljava/lang/Object;I)Z
+	public fun canRemoveData (Ljava/lang/Object;I)Z
+	public abstract fun moveData (II)Z
+	public abstract fun removeData (Ljava/lang/Object;)Ljava/lang/Object;
+	public abstract fun removeDataAt (I)Ljava/lang/Object;
+}
+
+public abstract interface class jm/droid/lib/smartadapter/SmartAdapterMutableData : jm/droid/lib/smartadapter/SmartAdapterItemMutations {
+	public fun appendData (Ljava/lang/Object;)V
+	public fun appendData (Ljava/util/List;)V
+	public abstract fun appendData (Ljava/util/List;I)V
+	public abstract fun moveData (II)Z
+	public abstract fun removeData (Ljava/lang/Object;)Ljava/lang/Object;
+	public abstract fun removeDataAt (I)Ljava/lang/Object;
+	public abstract fun setData (Ljava/util/List;)V
+	public abstract fun submitData (Ljava/util/List;Lkotlin/jvm/functions/Function0;)V
+	public static synthetic fun submitData$default (Ljm/droid/lib/smartadapter/SmartAdapterMutableData;Ljava/util/List;Lkotlin/jvm/functions/Function0;ILjava/lang/Object;)V
+	public abstract fun updateDataAt (ILjava/lang/Object;)V
+}
+
+public abstract interface class jm/droid/lib/smartadapter/SmartAdapterSections {
+	public fun appendFooter (Ljava/lang/Object;)V
+	public fun appendFooter (Ljava/util/List;)V
+	public abstract fun appendFooter (Ljava/util/List;I)V
+	public fun appendHeader (Ljava/lang/Object;)V
+	public fun appendHeader (Ljava/util/List;)V
+	public abstract fun appendHeader (Ljava/util/List;I)V
+	public abstract fun removeFooter (Ljava/lang/Object;)Ljava/lang/Object;
+	public abstract fun removeFooterAt (I)Ljava/lang/Object;
+	public abstract fun removeHeader (Ljava/lang/Object;)Ljava/lang/Object;
+	public abstract fun removeHeaderAt (I)Ljava/lang/Object;
+	public abstract fun setFooters (Ljava/util/List;)V
+	public abstract fun setHeaders (Ljava/util/List;)V
+	public abstract fun updateFooterAt (ILjava/lang/Object;)V
+	public abstract fun updateHeaderAt (ILjava/lang/Object;)V
+}
+
+public abstract class jm/droid/lib/smartadapter/core/ItemViewDelegate {
+	public fun <init> ()V
+	public fun areContentsTheSame (Ljava/lang/Object;Ljava/lang/Object;)Z
+	public fun areItemsTheSame (Ljava/lang/Object;Ljava/lang/Object;)Z
+	public fun getChangePayload (Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+	public fun getItemId (Ljava/lang/Object;)J
+	public abstract fun onBindViewHolder (Landroidx/recyclerview/widget/RecyclerView$ViewHolder;ILjava/lang/Object;)V
+	public fun onBindViewHolder (Landroidx/recyclerview/widget/RecyclerView$ViewHolder;ILjava/lang/Object;Ljava/util/List;)V
+	public abstract fun onConfigViewHolder (Landroidx/recyclerview/widget/RecyclerView$ViewHolder;)V
+	public abstract fun onCreateViewHolder (Landroid/content/Context;Landroid/view/ViewGroup;)Landroidx/recyclerview/widget/RecyclerView$ViewHolder;
+	public fun onFailedToRecycleView (Landroidx/recyclerview/widget/RecyclerView$ViewHolder;)Z
+	public fun onViewAttachedToWindow (Landroidx/recyclerview/widget/RecyclerView$ViewHolder;)V
+	public fun onViewDetachedFromWindow (Landroidx/recyclerview/widget/RecyclerView$ViewHolder;)V
+	public fun onViewRecycled (Landroidx/recyclerview/widget/RecyclerView$ViewHolder;)V
+	public final fun sendEvent (Ljava/lang/Object;ILjava/lang/Object;)V
+	public fun spanCount (I)I
+}
+
+public abstract interface class jm/droid/lib/smartadapter/core/ItemViewDelegate$OnCardEvent {
+	public abstract fun onCardEvent (Ljava/lang/Object;ILjava/lang/Object;)V
+}
+
+public abstract class jm/droid/lib/smartadapter/core/ViewBindingDelegate : jm/droid/lib/smartadapter/core/ItemViewDelegate {
+	public fun <init> ()V
+	protected final fun getAbsoluteAdapterPosition (Landroid/view/View;)I
+	protected final fun getBindingAdapterPosition (Landroid/view/View;)I
+	protected final fun getLayoutPosition (Landroid/view/View;)I
+	protected final fun getRecyclerLayoutParams (Landroid/view/View;)Landroidx/recyclerview/widget/RecyclerView$LayoutParams;
+	public abstract fun onBindItem (Landroidx/viewbinding/ViewBinding;ILjava/lang/Object;)V
+	public fun onBindItem (Landroidx/viewbinding/ViewBinding;ILjava/lang/Object;Ljava/util/List;)V
+	public synthetic fun onBindViewHolder (Landroidx/recyclerview/widget/RecyclerView$ViewHolder;ILjava/lang/Object;)V
+	public synthetic fun onBindViewHolder (Landroidx/recyclerview/widget/RecyclerView$ViewHolder;ILjava/lang/Object;Ljava/util/List;)V
+	public fun onBindViewHolder (Ljm/droid/lib/smartadapter/core/ViewBindingDelegate$Holder;ILjava/lang/Object;)V
+	public fun onBindViewHolder (Ljm/droid/lib/smartadapter/core/ViewBindingDelegate$Holder;ILjava/lang/Object;Ljava/util/List;)V
+	public abstract fun onCreateViewBinding (Landroid/content/Context;Landroid/view/ViewGroup;)Landroidx/viewbinding/ViewBinding;
+	public synthetic fun onCreateViewHolder (Landroid/content/Context;Landroid/view/ViewGroup;)Landroidx/recyclerview/widget/RecyclerView$ViewHolder;
+	public fun onCreateViewHolder (Landroid/content/Context;Landroid/view/ViewGroup;)Ljm/droid/lib/smartadapter/core/ViewBindingDelegate$Holder;
+	public synthetic fun onViewRecycled (Landroidx/recyclerview/widget/RecyclerView$ViewHolder;)V
+	public fun onViewRecycled (Ljm/droid/lib/smartadapter/core/ViewBindingDelegate$Holder;)V
+}
+
+public final class jm/droid/lib/smartadapter/core/ViewBindingDelegate$Holder : androidx/recyclerview/widget/RecyclerView$ViewHolder {
+	public fun <init> (Landroidx/viewbinding/ViewBinding;)V
+	public final fun getBinding ()Landroidx/viewbinding/ViewBinding;
+	public final fun getData ()Ljava/lang/Object;
+}
+
+public final class jm/droid/lib/smartadapter/core/ViewPropertyAnimatorX {
+	public static final field Companion Ljm/droid/lib/smartadapter/core/ViewPropertyAnimatorX$Companion;
+	public fun <init> (Landroid/view/View;)V
+	public final fun alpha (F)Ljm/droid/lib/smartadapter/core/ViewPropertyAnimatorX;
+	public final fun alphaBy (F)Ljm/droid/lib/smartadapter/core/ViewPropertyAnimatorX;
+	public final fun cancel ()V
+	public final fun getDuration ()J
+	public final fun getInterpolator ()Landroid/view/animation/Interpolator;
+	public final fun getStartDelay ()J
+	public final fun h (F)Ljm/droid/lib/smartadapter/core/ViewPropertyAnimatorX;
+	public final fun hBy (F)Ljm/droid/lib/smartadapter/core/ViewPropertyAnimatorX;
+	public final fun rotation (F)Ljm/droid/lib/smartadapter/core/ViewPropertyAnimatorX;
+	public final fun rotationBy (F)Ljm/droid/lib/smartadapter/core/ViewPropertyAnimatorX;
+	public final fun rotationX (F)Ljm/droid/lib/smartadapter/core/ViewPropertyAnimatorX;
+	public final fun rotationXBy (F)Ljm/droid/lib/smartadapter/core/ViewPropertyAnimatorX;
+	public final fun rotationY (F)Ljm/droid/lib/smartadapter/core/ViewPropertyAnimatorX;
+	public final fun rotationYBy (F)Ljm/droid/lib/smartadapter/core/ViewPropertyAnimatorX;
+	public final fun scaleX (F)Ljm/droid/lib/smartadapter/core/ViewPropertyAnimatorX;
+	public final fun scaleXBy (F)Ljm/droid/lib/smartadapter/core/ViewPropertyAnimatorX;
+	public final fun scaleY (F)Ljm/droid/lib/smartadapter/core/ViewPropertyAnimatorX;
+	public final fun scaleYBy (F)Ljm/droid/lib/smartadapter/core/ViewPropertyAnimatorX;
+	public final fun setDuration (J)Ljm/droid/lib/smartadapter/core/ViewPropertyAnimatorX;
+	public final fun setInterpolator (Landroid/view/animation/Interpolator;)Ljm/droid/lib/smartadapter/core/ViewPropertyAnimatorX;
+	public final fun setListener (Landroid/animation/Animator$AnimatorListener;)Ljm/droid/lib/smartadapter/core/ViewPropertyAnimatorX;
+	public final fun setStartDelay (J)Ljm/droid/lib/smartadapter/core/ViewPropertyAnimatorX;
+	public final fun setUpdateListener (Landroid/animation/ValueAnimator$AnimatorUpdateListener;)Ljm/droid/lib/smartadapter/core/ViewPropertyAnimatorX;
+	public final fun start ()V
+	public final fun translationX (F)Ljm/droid/lib/smartadapter/core/ViewPropertyAnimatorX;
+	public final fun translationXBy (F)Ljm/droid/lib/smartadapter/core/ViewPropertyAnimatorX;
+	public final fun translationY (F)Ljm/droid/lib/smartadapter/core/ViewPropertyAnimatorX;
+	public final fun translationYBy (F)Ljm/droid/lib/smartadapter/core/ViewPropertyAnimatorX;
+	public final fun translationZ (F)Ljm/droid/lib/smartadapter/core/ViewPropertyAnimatorX;
+	public final fun translationZBy (F)Ljm/droid/lib/smartadapter/core/ViewPropertyAnimatorX;
+	public final fun w (F)Ljm/droid/lib/smartadapter/core/ViewPropertyAnimatorX;
+	public final fun wBy (F)Ljm/droid/lib/smartadapter/core/ViewPropertyAnimatorX;
+	public final fun withEndAction (Ljava/lang/Runnable;)Ljm/droid/lib/smartadapter/core/ViewPropertyAnimatorX;
+	public final fun withLayer ()Ljm/droid/lib/smartadapter/core/ViewPropertyAnimatorX;
+	public final fun withStartAction (Ljava/lang/Runnable;)Ljm/droid/lib/smartadapter/core/ViewPropertyAnimatorX;
+	public final fun x (F)Ljm/droid/lib/smartadapter/core/ViewPropertyAnimatorX;
+	public final fun xBy (F)Ljm/droid/lib/smartadapter/core/ViewPropertyAnimatorX;
+	public final fun y (F)Ljm/droid/lib/smartadapter/core/ViewPropertyAnimatorX;
+	public final fun yBy (F)Ljm/droid/lib/smartadapter/core/ViewPropertyAnimatorX;
+	public final fun z (F)Ljm/droid/lib/smartadapter/core/ViewPropertyAnimatorX;
+	public final fun zBy (F)Ljm/droid/lib/smartadapter/core/ViewPropertyAnimatorX;
+}
+
+public final class jm/droid/lib/smartadapter/core/ViewPropertyAnimatorX$Companion {
+}
+
+public final class jm/droid/lib/smartadapter/core/ViewPropertyAnimatorXKt {
+	public static final fun animateX (Landroid/view/View;)Ljm/droid/lib/smartadapter/core/ViewPropertyAnimatorX;
+}
+
+public final class jm/droid/lib/smartadapter/databinding/EmptyCardLayoutBinding : androidx/viewbinding/ViewBinding {
+	public final field text Landroid/widget/TextView;
+	public static fun bind (Landroid/view/View;)Ljm/droid/lib/smartadapter/databinding/EmptyCardLayoutBinding;
+	public synthetic fun getRoot ()Landroid/view/View;
+	public fun getRoot ()Landroidx/constraintlayout/widget/ConstraintLayout;
+	public static fun inflate (Landroid/view/LayoutInflater;)Ljm/droid/lib/smartadapter/databinding/EmptyCardLayoutBinding;
+	public static fun inflate (Landroid/view/LayoutInflater;Landroid/view/ViewGroup;Z)Ljm/droid/lib/smartadapter/databinding/EmptyCardLayoutBinding;
+}
+
+public final class jm/droid/lib/smartadapter/model/EmptyDataModel {
+	public static final field Companion Ljm/droid/lib/smartadapter/model/EmptyDataModel$Companion;
+}
+
+public final class jm/droid/lib/smartadapter/model/EmptyDataModel$Companion {
+	public final fun obtain ()Ljm/droid/lib/smartadapter/model/EmptyDataModel;
+}
+
+public class jm/droid/lib/smartadapter/stick/StickGridLayoutManager : androidx/recyclerview/widget/GridLayoutManager, jm/droid/lib/smartadapter/stick/StickItemLayoutManager {
+	public fun <init> (Landroid/content/Context;I)V
+	public fun <init> (Landroid/content/Context;IIZ)V
+	public fun <init> (Landroid/content/Context;Landroid/util/AttributeSet;II)V
+	public fun canScrollHorizontally ()Z
+	public fun canScrollVertically ()Z
+	public fun computeHorizontalScrollExtent (Landroidx/recyclerview/widget/RecyclerView$State;)I
+	public fun computeHorizontalScrollOffset (Landroidx/recyclerview/widget/RecyclerView$State;)I
+	public fun computeHorizontalScrollRange (Landroidx/recyclerview/widget/RecyclerView$State;)I
+	public fun computeScrollVectorForPosition (I)Landroid/graphics/PointF;
+	public fun computeVerticalScrollExtent (Landroidx/recyclerview/widget/RecyclerView$State;)I
+	public fun computeVerticalScrollOffset (Landroidx/recyclerview/widget/RecyclerView$State;)I
+	public fun computeVerticalScrollRange (Landroidx/recyclerview/widget/RecyclerView$State;)I
+	public fun isHover (Landroid/view/View;)Z
+	public fun onAdapterChanged (Landroidx/recyclerview/widget/RecyclerView$Adapter;Landroidx/recyclerview/widget/RecyclerView$Adapter;)V
+	public fun onAttachedToWindow (Landroidx/recyclerview/widget/RecyclerView;)V
+	public fun onDetachedFromWindow (Landroidx/recyclerview/widget/RecyclerView;Landroidx/recyclerview/widget/RecyclerView$Recycler;)V
+	public fun onFocusSearchFailed (Landroid/view/View;ILandroidx/recyclerview/widget/RecyclerView$Recycler;Landroidx/recyclerview/widget/RecyclerView$State;)Landroid/view/View;
+	public fun onLayoutChildren (Landroidx/recyclerview/widget/RecyclerView$Recycler;Landroidx/recyclerview/widget/RecyclerView$State;)V
+	public fun onRestoreInstanceState (Landroid/os/Parcelable;)V
+	public fun onSaveInstanceState ()Landroid/os/Parcelable;
+	public fun scrollHorizontallyBy (ILandroidx/recyclerview/widget/RecyclerView$Recycler;Landroidx/recyclerview/widget/RecyclerView$State;)I
+	public fun scrollToPosition (I)V
+	public fun scrollToPositionWithOffset (II)V
+	public fun scrollVerticallyBy (ILandroidx/recyclerview/widget/RecyclerView$Recycler;Landroidx/recyclerview/widget/RecyclerView$State;)I
+	public fun setHoverTranslationX (F)V
+	public fun setHoverTranslationY (F)V
+	public fun setScrollEnabled (Z)Ljm/droid/lib/smartadapter/stick/StickGridLayoutManager;
+}
+
+public class jm/droid/lib/smartadapter/stick/StickGridLayoutManager$SavedState : android/os/Parcelable {
+	public static final field CREATOR Landroid/os/Parcelable$Creator;
+	public fun <init> ()V
+	public fun <init> (Landroid/os/Parcel;)V
+	public fun describeContents ()I
+	public fun writeToParcel (Landroid/os/Parcel;I)V
+}
+
+public abstract interface class jm/droid/lib/smartadapter/stick/StickItemLayoutManager {
+	public abstract fun isHover (Landroid/view/View;)Z
+}
+
+public class jm/droid/lib/smartadapter/stick/StickLinearLayoutManager : androidx/recyclerview/widget/LinearLayoutManager, jm/droid/lib/smartadapter/stick/StickItemLayoutManager {
+	public fun <init> (Landroid/content/Context;)V
+	public fun <init> (Landroid/content/Context;IZ)V
+	public fun <init> (Landroid/content/Context;Landroid/util/AttributeSet;II)V
+	public fun canScrollHorizontally ()Z
+	public fun canScrollVertically ()Z
+	public fun computeHorizontalScrollExtent (Landroidx/recyclerview/widget/RecyclerView$State;)I
+	public fun computeHorizontalScrollOffset (Landroidx/recyclerview/widget/RecyclerView$State;)I
+	public fun computeHorizontalScrollRange (Landroidx/recyclerview/widget/RecyclerView$State;)I
+	public fun computeScrollVectorForPosition (I)Landroid/graphics/PointF;
+	public fun computeVerticalScrollExtent (Landroidx/recyclerview/widget/RecyclerView$State;)I
+	public fun computeVerticalScrollOffset (Landroidx/recyclerview/widget/RecyclerView$State;)I
+	public fun computeVerticalScrollRange (Landroidx/recyclerview/widget/RecyclerView$State;)I
+	public fun findFirstCompletelyVisibleItemPosition ()I
+	public fun findFirstVisibleItemPosition ()I
+	public fun findLastCompletelyVisibleItemPosition ()I
+	public fun findLastVisibleItemPosition ()I
+	public fun hasHover ()Z
+	public fun isHover (Landroid/view/View;)Z
+	public fun onAdapterChanged (Landroidx/recyclerview/widget/RecyclerView$Adapter;Landroidx/recyclerview/widget/RecyclerView$Adapter;)V
+	public fun onAttachedToWindow (Landroidx/recyclerview/widget/RecyclerView;)V
+	public fun onDetachedFromWindow (Landroidx/recyclerview/widget/RecyclerView;Landroidx/recyclerview/widget/RecyclerView$Recycler;)V
+	public fun onFocusSearchFailed (Landroid/view/View;ILandroidx/recyclerview/widget/RecyclerView$Recycler;Landroidx/recyclerview/widget/RecyclerView$State;)Landroid/view/View;
+	public fun onLayoutChildren (Landroidx/recyclerview/widget/RecyclerView$Recycler;Landroidx/recyclerview/widget/RecyclerView$State;)V
+	public fun onRestoreInstanceState (Landroid/os/Parcelable;)V
+	public fun onSaveInstanceState ()Landroid/os/Parcelable;
+	public fun scrollHorizontallyBy (ILandroidx/recyclerview/widget/RecyclerView$Recycler;Landroidx/recyclerview/widget/RecyclerView$State;)I
+	public fun scrollToPosition (I)V
+	public fun scrollToPositionWithOffset (II)V
+	public fun scrollVerticallyBy (ILandroidx/recyclerview/widget/RecyclerView$Recycler;Landroidx/recyclerview/widget/RecyclerView$State;)I
+	public fun setHoverTranslationX (F)V
+	public fun setHoverTranslationY (F)V
+	public fun setScrollEnabled (Z)Ljm/droid/lib/smartadapter/stick/StickLinearLayoutManager;
+	public fun smoothScrollToPosition (Landroidx/recyclerview/widget/RecyclerView;Landroidx/recyclerview/widget/RecyclerView$State;I)V
+}
+
+public class jm/droid/lib/smartadapter/stick/StickLinearLayoutManager$SavedState : android/os/Parcelable {
+	public static final field CREATOR Landroid/os/Parcelable$Creator;
+	public fun <init> ()V
+	public fun <init> (Landroid/os/Parcel;)V
+	public fun describeContents ()I
+	public fun writeToParcel (Landroid/os/Parcel;I)V
+}
+
+public class jm/droid/lib/smartadapter/stick/StickStaggeredGridLayoutManager : androidx/recyclerview/widget/StaggeredGridLayoutManager, jm/droid/lib/smartadapter/stick/StickItemLayoutManager {
+	public fun <init> (II)V
+	public fun <init> (Landroid/content/Context;Landroid/util/AttributeSet;II)V
+	public fun canScrollHorizontally ()Z
+	public fun canScrollVertically ()Z
+	public fun computeHorizontalScrollExtent (Landroidx/recyclerview/widget/RecyclerView$State;)I
+	public fun computeHorizontalScrollOffset (Landroidx/recyclerview/widget/RecyclerView$State;)I
+	public fun computeHorizontalScrollRange (Landroidx/recyclerview/widget/RecyclerView$State;)I
+	public fun computeScrollVectorForPosition (I)Landroid/graphics/PointF;
+	public fun computeVerticalScrollExtent (Landroidx/recyclerview/widget/RecyclerView$State;)I
+	public fun computeVerticalScrollOffset (Landroidx/recyclerview/widget/RecyclerView$State;)I
+	public fun computeVerticalScrollRange (Landroidx/recyclerview/widget/RecyclerView$State;)I
+	public fun isHover (Landroid/view/View;)Z
+	public fun onAdapterChanged (Landroidx/recyclerview/widget/RecyclerView$Adapter;Landroidx/recyclerview/widget/RecyclerView$Adapter;)V
+	public fun onAttachedToWindow (Landroidx/recyclerview/widget/RecyclerView;)V
+	public fun onDetachedFromWindow (Landroidx/recyclerview/widget/RecyclerView;Landroidx/recyclerview/widget/RecyclerView$Recycler;)V
+	public fun onFocusSearchFailed (Landroid/view/View;ILandroidx/recyclerview/widget/RecyclerView$Recycler;Landroidx/recyclerview/widget/RecyclerView$State;)Landroid/view/View;
+	public fun onLayoutChildren (Landroidx/recyclerview/widget/RecyclerView$Recycler;Landroidx/recyclerview/widget/RecyclerView$State;)V
+	public fun onRestoreInstanceState (Landroid/os/Parcelable;)V
+	public fun onSaveInstanceState ()Landroid/os/Parcelable;
+	public fun scrollHorizontallyBy (ILandroidx/recyclerview/widget/RecyclerView$Recycler;Landroidx/recyclerview/widget/RecyclerView$State;)I
+	public fun scrollToPosition (I)V
+	public fun scrollToPositionWithOffset (II)V
+	public fun scrollVerticallyBy (ILandroidx/recyclerview/widget/RecyclerView$Recycler;Landroidx/recyclerview/widget/RecyclerView$State;)I
+	public fun setHoverTranslationX (F)V
+	public fun setHoverTranslationY (F)V
+	public fun setScrollEnabled (Z)Ljm/droid/lib/smartadapter/stick/StickStaggeredGridLayoutManager;
+}
+
+public class jm/droid/lib/smartadapter/stick/StickStaggeredGridLayoutManager$SavedState : android/os/Parcelable {
+	public static final field CREATOR Landroid/os/Parcelable$Creator;
+	public fun <init> ()V
+	public fun <init> (Landroid/os/Parcel;)V
+	public fun describeContents ()I
+	public fun writeToParcel (Landroid/os/Parcel;I)V
+}
+

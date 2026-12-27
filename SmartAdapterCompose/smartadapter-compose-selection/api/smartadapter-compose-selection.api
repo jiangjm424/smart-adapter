@@ -1,0 +1,49 @@
+public final class jm/droid/lib/smartadapter/compose/selection/SmartSelectionController : jm/droid/lib/smartadapter/compose/SmartComposeItemExtension {
+	public static final field $stable I
+	public fun <init> (Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;)V
+	public synthetic fun <init> (Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public fun Content (Ljm/droid/lib/smartadapter/compose/SmartComposeItemScope;Lkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;I)V
+	public final fun clearSelection ()Z
+	public final fun enterSelectionMode ()Z
+	public final fun exitSelectionMode (Z)Z
+	public static synthetic fun exitSelectionMode$default (Ljm/droid/lib/smartadapter/compose/selection/SmartSelectionController;ZILjava/lang/Object;)Z
+	public final fun getSelectableCount ()I
+	public final fun getSelectedCount ()I
+	public final fun getSelectedItems ()Ljava/util/List;
+	public final fun getSelectionMode ()Z
+	public final fun getState ()Ljm/droid/lib/smartadapter/compose/selection/SmartSelectionState;
+	public final fun invertSelection ()Z
+	public final fun isSelected (Ljava/lang/Object;)Z
+	public final fun selectAll ()Z
+	public final fun setSelected (Ljava/lang/Object;Z)Z
+	public final fun toggleSelection (Ljava/lang/Object;)Z
+}
+
+public final class jm/droid/lib/smartadapter/compose/selection/SmartSelectionItemState {
+	public static final field $stable I
+	public final fun getSelectable ()Z
+	public final fun getSelected ()Z
+	public final fun getSelectionMode ()Z
+	public final fun toggle ()Z
+}
+
+public final class jm/droid/lib/smartadapter/compose/selection/SmartSelectionItemStateKt {
+	public static final fun getSelectionState (Ljm/droid/lib/smartadapter/compose/SmartComposeItemScope;Landroidx/compose/runtime/Composer;I)Ljm/droid/lib/smartadapter/compose/selection/SmartSelectionItemState;
+}
+
+public final class jm/droid/lib/smartadapter/compose/selection/SmartSelectionState {
+	public static final field $stable I
+	public fun <init> (ZII)V
+	public final fun component1 ()Z
+	public final fun component2 ()I
+	public final fun component3 ()I
+	public final fun copy (ZII)Ljm/droid/lib/smartadapter/compose/selection/SmartSelectionState;
+	public static synthetic fun copy$default (Ljm/droid/lib/smartadapter/compose/selection/SmartSelectionState;ZIIILjava/lang/Object;)Ljm/droid/lib/smartadapter/compose/selection/SmartSelectionState;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getSelectableCount ()I
+	public final fun getSelectedCount ()I
+	public final fun getSelectionMode ()Z
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
