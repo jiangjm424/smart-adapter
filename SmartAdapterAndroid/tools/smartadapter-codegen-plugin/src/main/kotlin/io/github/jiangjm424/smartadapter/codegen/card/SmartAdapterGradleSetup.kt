@@ -20,7 +20,7 @@ import com.android.tools.idea.wizard.template.ModuleTemplateData
 import com.android.tools.idea.wizard.template.RecipeExecutor
 
 private const val SMART_ADAPTER_VERSION = "1.0.0"
-private const val SMART_ADAPTER_PLUGIN_VERSION = "1.0.1"
+private const val SMART_ADAPTER_PLUGIN_VERSION = "1.0.0"
 private const val CONSTRAINT_LAYOUT_VERSION = "2.1.4"
 private const val SMART_ADAPTER_MODULE = "smartadapter"
 private const val DATA_PARSER_MODULE = "smartadapter-data-parser"

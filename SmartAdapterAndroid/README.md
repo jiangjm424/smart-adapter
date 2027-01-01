@@ -437,7 +437,7 @@ Apply the Gradle plugin to the application and add `smartadapter-ksp` to every m
 ```kotlin
 plugins {
     id("com.google.devtools.ksp") version "1.9.24-1.0.20"
-    id("io.github.jiangjm424.smartadapter") version "1.0.1"
+    id("io.github.jiangjm424.smartadapter") version "1.0.0"
 }
 
 dependencies {
@@ -456,7 +456,7 @@ Apply both KSP and the SmartAdapter Gradle plugin to every Android module that d
 ```kotlin
 plugins {
     id("com.google.devtools.ksp") version "1.9.24-1.0.20"
-    id("io.github.jiangjm424.smartadapter") version "1.0.1"
+    id("io.github.jiangjm424.smartadapter") version "1.0.0"
 }
 
 dependencies {
@@ -503,7 +503,7 @@ Activity result handling is intentionally owned by the host Activity or Fragment
 - `data-model`: shared demo models.
 - `server-mock`: debug-only demo response provider.
 
-Compose support remains out of scope. `publish_local.sh` publishes the Android libraries and KSP processor at `1.0.0` to Maven Local. It publishes the Gradle plugin JAR directly at `io.github.jiangjm424.smartadapter:io.github.jiangjm424.smartadapter.gradle.plugin:1.0.1`. The plugin version is set independently by `POM_VERSION` in [the plugin properties](smartadapter-gradle-plugin/gradle.properties).
+Compose support remains out of scope. `publish_local.sh` publishes the Android libraries and KSP processor at `1.0.0` to Maven Local. It publishes the Gradle plugin JAR directly at `io.github.jiangjm424.smartadapter:io.github.jiangjm424.smartadapter.gradle.plugin:1.0.0`. The plugin version is set independently by `POM_VERSION` in [the plugin properties](smartadapter-gradle-plugin/gradle.properties).
 
 ## Demo app
 

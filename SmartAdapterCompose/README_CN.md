@@ -4,7 +4,7 @@
 
 SmartAdapter Compose 是一个模块化的 Android Compose 异构列表库。它将运行时模型类型映射到对应的 `ComposeItemRenderer`，再把解析后的内容输出到 Compose 标准懒加载布局中；业务数据和页面状态仍由调用方持有。
 
-> 项目状态：MVP。公开 API 已通过仓库内提交的二进制 API 快照进行约束，版本 `0.0.6` 已配置 Maven Central 发布能力。
+> 项目状态：MVP。公开 API 已通过仓库内提交的二进制 API 快照进行约束，版本 `1.0.0` 已配置 Maven Central 发布能力。
 
 ## 核心能力
 
@@ -72,14 +72,14 @@ APK 输出到 `sample/build/outputs/apk/debug/`。sample 使用本地工程依�
 
 ## 快速接入
 
-版本 `0.0.6` 发布到 Maven Central 后，应用至少依赖核心制品，并按需添加可选制品：
+版本 `1.0.0` 发布到 Maven Central 后，应用至少依赖核心制品，并按需添加可选制品：
 
 ```kotlin
 dependencies {
-    implementation("io.github.jiangjm424:smartadapter-compose:0.0.6")
+    implementation("io.github.jiangjm424:smartadapter-compose:1.0.0")
     // 可选：
-    implementation("io.github.jiangjm424:smartadapter-compose-paging:0.0.6")
-    implementation("io.github.jiangjm424:smartadapter-compose-selection:0.0.6")
+    implementation("io.github.jiangjm424:smartadapter-compose-paging:1.0.0")
+    implementation("io.github.jiangjm424:smartadapter-compose-selection:1.0.0")
 }
 ```
 
@@ -133,11 +133,11 @@ val registry = smartComposeRegistry {
 ```kotlin
 plugins {
     alias(libs.plugins.ksp)
-    id("io.github.jiangjm424.smartadapter.compose") version "0.0.7"
+    id("io.github.jiangjm424.smartadapter.compose") version "1.0.0"
 }
 
 dependencies {
-    ksp("io.github.jiangjm424:smartadapter-compose-ksp:0.0.6")
+    ksp("io.github.jiangjm424:smartadapter-compose-ksp:1.0.0")
 }
 ```
 
@@ -407,7 +407,7 @@ sample 对齐 View 版 SmartAdapter 示例，共有三组 20 个页面：
 ./publish_remote.sh
 ```
 
-根构建发布 8 个版本为 `0.0.6` 的库模块。插件构建将实现 JAR 直接发布到 `io.github.jiangjm424.smartadapter.compose:io.github.jiangjm424.smartadapter.compose.gradle.plugin:0.0.7`，版本由[插件配置](smartadapter-compose-gradle-plugin/gradle.properties)单独指定。`sample` 与 `server-mock` 不参与发布。
+根构建发布 8 个版本为 `1.0.0` 的库模块。插件构建将实现 JAR 直接发布到 `io.github.jiangjm424.smartadapter.compose:io.github.jiangjm424.smartadapter.compose.gradle.plugin:1.0.0`，版本由[插件配置](smartadapter-compose-gradle-plugin/gradle.properties)单独指定。`sample` 与 `server-mock` 不参与发布。
 
 ## 项目结构
 

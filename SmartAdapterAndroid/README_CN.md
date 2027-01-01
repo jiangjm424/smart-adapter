@@ -456,7 +456,7 @@ smartAdapter.submitData(models)
 ```kotlin
 plugins {
     id("com.google.devtools.ksp") version "1.9.24-1.0.20"
-    id("io.github.jiangjm424.smartadapter") version "1.0.1"
+    id("io.github.jiangjm424.smartadapter") version "1.0.0"
 }
 
 dependencies {
@@ -475,7 +475,7 @@ dependencies {
 ```kotlin
 plugins {
     id("com.google.devtools.ksp") version "1.9.24-1.0.20"
-    id("io.github.jiangjm424.smartadapter") version "1.0.1"
+    id("io.github.jiangjm424.smartadapter") version "1.0.0"
 }
 
 dependencies {
@@ -522,7 +522,7 @@ Activity Result 应由宿主 Activity 或 Fragment 管理，SmartAdapter 不提�
 - `data-model`：Demo 共用的数据模型。
 - `server-mock`：仅 Debug 使用的 Demo 数据源。
 
-Compose 不在当前支持范围内。执行 `publish_local.sh` 会将 Android 库和 KSP 处理器以 `1.0.0` 版本发布到 Maven Local，并将 Gradle 插件实现 JAR 直接发布到 `io.github.jiangjm424.smartadapter:io.github.jiangjm424.smartadapter.gradle.plugin:1.0.1`。插件版本由[插件配置](smartadapter-gradle-plugin/gradle.properties)中的 `POM_VERSION` 单独指定。
+Compose 不在当前支持范围内。执行 `publish_local.sh` 会将 Android 库和 KSP 处理器以 `1.0.0` 版本发布到 Maven Local，并将 Gradle 插件实现 JAR 直接发布到 `io.github.jiangjm424.smartadapter:io.github.jiangjm424.smartadapter.gradle.plugin:1.0.0`。插件版本由[插件配置](smartadapter-gradle-plugin/gradle.properties)中的 `POM_VERSION` 单独指定。
 
 ## Demo 应用
 

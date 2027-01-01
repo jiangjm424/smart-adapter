@@ -1,6 +1,7 @@
 import com.vanniktech.maven.publish.JavaLibrary
 import com.vanniktech.maven.publish.JavadocJar
 import java.util.Properties
+import org.jetbrains.kotlin.gradle.dsl.JvmTarget
 
 plugins {
     `kotlin-dsl`
@@ -21,6 +22,15 @@ sharedPomProperties.forEach { (name, value) ->
 val smartAdapterPluginId = "io.github.jiangjm424.smartadapter.compose"
 group = smartAdapterPluginId
 version = property("POM_VERSION").toString()
+
+java {
+    sourceCompatibility = JavaVersion.VERSION_17
+    targetCompatibility = JavaVersion.VERSION_17
+}
+
+kotlin {
+    compilerOptions.jvmTarget.set(JvmTarget.JVM_17)
+}
 
 dependencies {
     compileOnly(libs.gradlePlugin.android)

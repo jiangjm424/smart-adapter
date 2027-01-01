@@ -21,7 +21,7 @@
 
 ### 1.1 选择依赖
 
-最小接入只需要 `smartadapter-compose`。以下制品的 group 均为 `io.github.jiangjm424`，仓库配置版本为 `0.0.6`：
+最小接入只需要 `smartadapter-compose`。以下制品的 group 均为 `io.github.jiangjm424`，仓库配置版本为 `1.0.0`：
 
 | 需要的功能 | 额外制品 | 页面入口 |
 | --- | --- | --- |
@@ -49,7 +49,7 @@ dependencyResolutionManagement {
 
 ```kotlin
 dependencies {
-    implementation("io.github.jiangjm424:smartadapter-compose:0.0.6")
+    implementation("io.github.jiangjm424:smartadapter-compose:1.0.0")
     // 本教程的页面使用 Material 3；使用自己的 UI 组件时可省略这一项。
     implementation(platform("androidx.compose:compose-bom:2025.05.00"))
     implementation("androidx.compose.material3:material3")
@@ -628,7 +628,7 @@ Parser 不负责 HTTP 或 JSON 文本解码。此例的 `data` 是已解码的 `
 ```kotlin
 plugins {
     id("com.google.devtools.ksp") version "2.3.6" apply false
-    id("io.github.jiangjm424.smartadapter.compose") version "0.0.7" apply false
+    id("io.github.jiangjm424.smartadapter.compose") version "1.0.0" apply false
 }
 ```
 
@@ -641,9 +641,9 @@ plugins {
 }
 
 dependencies {
-    implementation("io.github.jiangjm424:smartadapter-compose:0.0.6")
-    implementation("io.github.jiangjm424:smartadapter-compose-data-parser:0.0.6")
-    ksp("io.github.jiangjm424:smartadapter-compose-ksp:0.0.6")
+    implementation("io.github.jiangjm424:smartadapter-compose:1.0.0")
+    implementation("io.github.jiangjm424:smartadapter-compose-data-parser:1.0.0")
+    ksp("io.github.jiangjm424:smartadapter-compose-ksp:1.0.0")
 }
 ```
 
@@ -779,9 +779,9 @@ android {
 }
 
 dependencies {
-    implementation("io.github.jiangjm424:smartadapter-compose:0.0.6")
-    implementation("io.github.jiangjm424:smartadapter-compose-data-parser:0.0.6")
-    ksp("io.github.jiangjm424:smartadapter-compose-ksp:0.0.6")
+    implementation("io.github.jiangjm424:smartadapter-compose:1.0.0")
+    implementation("io.github.jiangjm424:smartadapter-compose-data-parser:1.0.0")
+    ksp("io.github.jiangjm424:smartadapter-compose-ksp:1.0.0")
     // 本节功能模块的 Renderer 使用 Material 3：
     implementation(platform("androidx.compose:compose-bom:2025.05.00"))
     implementation("androidx.compose.material3:material3")
@@ -872,8 +872,8 @@ android {
 dependencies {
     implementation(project(":feature-users"))
     implementation(project(":feature-banner"))
-    implementation("io.github.jiangjm424:smartadapter-compose:0.0.6")
-    implementation("io.github.jiangjm424:smartadapter-compose-data-parser:0.0.6")
+    implementation("io.github.jiangjm424:smartadapter-compose:1.0.0")
+    implementation("io.github.jiangjm424:smartadapter-compose-data-parser:1.0.0")
 }
 ```
 
@@ -971,12 +971,12 @@ pluginManagement {
 }
 ```
 
-在根工程集中声明版本。Gradle 插件 `0.0.7` 直接包含实现 JAR，运行库和 KSP 处理器使用 `0.0.6`。
+在根工程集中声明版本。Gradle 插件 `1.0.0` 直接包含实现 JAR，运行库和 KSP 处理器使用 `1.0.0`。
 
 ```kotlin
 plugins {
     id("com.google.devtools.ksp") version "2.3.6" apply false
-    id("io.github.jiangjm424.smartadapter.compose") version "0.0.7" apply false
+    id("io.github.jiangjm424.smartadapter.compose") version "1.0.0" apply false
 }
 ```
 
@@ -989,10 +989,10 @@ plugins {
 }
 
 dependencies {
-    implementation("io.github.jiangjm424:smartadapter-compose:0.0.6")
-    ksp("io.github.jiangjm424:smartadapter-compose-ksp:0.0.6")
+    implementation("io.github.jiangjm424:smartadapter-compose:1.0.0")
+    ksp("io.github.jiangjm424:smartadapter-compose-ksp:1.0.0")
     // 声明 Parser 的模块还需：
-    // implementation("io.github.jiangjm424:smartadapter-compose-data-parser:0.0.6")
+    // implementation("io.github.jiangjm424:smartadapter-compose-data-parser:1.0.0")
 }
 ```
 

@@ -4,7 +4,7 @@
 
 SmartAdapter Compose is a modular Android Compose library for rendering heterogeneous model lists. It maps each runtime model type to a `ComposeItemRenderer`, then emits the resolved content into standard Compose lazy layouts while keeping business data and screen state in the caller.
 
-> Project status: MVP. The public APIs are covered by committed binary API dumps, and version `0.0.6` is configured for Maven Central publication.
+> Project status: MVP. The public APIs are covered by committed binary API dumps, and version `1.0.0` is configured for Maven Central publication.
 
 ## Highlights
 
@@ -72,14 +72,14 @@ The APK is generated under `sample/build/outputs/apk/debug/`. The sample uses lo
 
 ## Quick start
 
-After version `0.0.6` is released to Maven Central, add the core artifact and any optional artifacts required by the application:
+After version `1.0.0` is released to Maven Central, add the core artifact and any optional artifacts required by the application:
 
 ```kotlin
 dependencies {
-    implementation("io.github.jiangjm424:smartadapter-compose:0.0.6")
+    implementation("io.github.jiangjm424:smartadapter-compose:1.0.0")
     // Optional:
-    implementation("io.github.jiangjm424:smartadapter-compose-paging:0.0.6")
-    implementation("io.github.jiangjm424:smartadapter-compose-selection:0.0.6")
+    implementation("io.github.jiangjm424:smartadapter-compose-paging:1.0.0")
+    implementation("io.github.jiangjm424:smartadapter-compose-selection:1.0.0")
 }
 ```
 
@@ -118,11 +118,11 @@ For automatic cross-module registration, apply KSP and the bundled Gradle plugin
 ```kotlin
 plugins {
     alias(libs.plugins.ksp)
-    id("io.github.jiangjm424.smartadapter.compose") version "0.0.7"
+    id("io.github.jiangjm424.smartadapter.compose") version "1.0.0"
 }
 
 dependencies {
-    ksp("io.github.jiangjm424:smartadapter-compose-ksp:0.0.6")
+    ksp("io.github.jiangjm424:smartadapter-compose-ksp:1.0.0")
 }
 ```
 
@@ -393,7 +393,7 @@ After configuring Maven Central credentials and signing, publish both builds fro
 ./publish_remote.sh
 ```
 
-The root build publishes the eight library modules at `0.0.6`. The included build publishes the plugin JAR directly at `io.github.jiangjm424.smartadapter.compose:io.github.jiangjm424.smartadapter.compose.gradle.plugin:0.0.7`. Its version is set in [the plugin properties](smartadapter-compose-gradle-plugin/gradle.properties). `sample` and `server-mock` are not published.
+The root build publishes the eight library modules at `1.0.0`. The included build publishes the plugin JAR directly at `io.github.jiangjm424.smartadapter.compose:io.github.jiangjm424.smartadapter.compose.gradle.plugin:1.0.0`. Its version is set in [the plugin properties](smartadapter-compose-gradle-plugin/gradle.properties). `sample` and `server-mock` are not published.
 
 ## Project structure
 

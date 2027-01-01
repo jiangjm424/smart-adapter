@@ -45,7 +45,7 @@ build/distributions/SmartAdapter Codegen-1.1.0.zip
 - 根据项目 Kotlin 版本应用匹配的 KSP 插件；
 - 添加 `smartadapter`、`smartadapter-data-parser`、`smartadapter-ksp` 和 ConstraintLayout 依赖。
 
-在 SmartAdapter 源码工程内，模板会添加对应的本地模块依赖。其他工程使用 SmartAdapter Gradle 插件 `1.0.1`，运行库和 KSP 处理器使用 `1.0.0`。已有的插件和依赖不会重复添加，现有版本声明也不会被模板主动覆盖。配置完成后需要执行 Gradle Sync，并确保项目仓库可以解析对应的 SmartAdapter 产物。
+在 SmartAdapter 源码工程内，模板会添加对应的本地模块依赖。其他工程的 SmartAdapter Gradle 插件、运行库和 KSP 处理器统一使用 `1.0.0`。已有的插件和依赖不会重复添加，现有版本声明也不会被模板主动覆盖。配置完成后需要执行 Gradle Sync，并确保项目仓库可以解析对应的 SmartAdapter 产物。
 
 在目标 Android 模块中打开 `File/New/Other/SmartAdapter Card`，或者右键模块源码目录后选择 `New/Other/SmartAdapter Card`。
 

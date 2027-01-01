@@ -330,7 +330,7 @@ Parser 负责协议转换，Delegate 负责 UI，SmartAdapter 负责列表快照
 ```kotlin
 plugins {
     id("com.google.devtools.ksp") version "1.9.24-1.0.20"
-    id("io.github.jiangjm424.smartadapter") version "1.0.1"
+    id("io.github.jiangjm424.smartadapter") version "1.0.0"
 }
 
 dependencies {
@@ -352,7 +352,7 @@ val parserManager = DataParserManager.builder()
     .build()
 ```
 
-Gradle 插件使用 `1.0.1`，运行库和 KSP 处理器使用 `1.0.0`。公共仓库尚未提供这些版本时，可执行 `publish_local.sh` 发布到本地，并在消费项目的插件仓库和依赖仓库中配置 `mavenLocal()`。
+Gradle 插件、运行库和 KSP 处理器统一使用 `1.0.0`。公共仓库尚未提供这些版本时，可执行 `publish_local.sh` 发布到本地，并在消费项目的插件仓库和依赖仓库中配置 `mavenLocal()`。
 
 ## 十一、这套工具链的代价
 
