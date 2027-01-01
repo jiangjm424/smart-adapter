@@ -1,4 +1,5 @@
 #!/bin/bash
+set -e
 
 if [[ `git status --porcelain` ]]; then
   echo "The baseline profile has changed. Commit the changes before publishing."
