@@ -10,5 +10,6 @@ setupComposeLibraryModule(name = "jm.droid.lib.smartadapter.compose.animation")
 
 dependencies {
     api(project(":smartadapter-compose"))
+    implementation(platform(libs.androidx.compose.bom))
     implementation(libs.androidx.compose.animation)
 }
