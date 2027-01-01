@@ -14,5 +14,8 @@ val Project.compileSdk: Int
 val Project.javaVersion: Int
     get() = intProperty("javaVersion")
 
+val Project.javaToolchainVersion: Int
+    get() = intProperty("javaToolchainVersion")
+
 private fun Project.intProperty(name: String): Int =
     providers.gradleProperty(name).get().toInt()

@@ -19,6 +19,7 @@ import org.gradle.kotlin.dsl.apply
 import org.gradle.kotlin.dsl.configure
 import org.gradle.kotlin.dsl.withType
 import org.jetbrains.kotlin.gradle.dsl.JvmTarget
+import org.jetbrains.kotlin.gradle.dsl.KotlinBaseExtension
 import org.jetbrains.kotlin.gradle.tasks.KotlinJvmCompile
 
 fun Project.setupLibraryModule(
@@ -112,6 +113,11 @@ private fun <T : BaseExtension> Project.setupBaseModule(
     name: String,
     action: T.() -> Unit,
 ) {
+    val target = JavaVersion.toVersion(javaVersion)
+    val kotlinTarget = JvmTarget.fromTarget(javaVersion)
+    extensions.configure<KotlinBaseExtension> {
+        jvmToolchain(project.javaToolchainVersion)
+    }
     android<T> {
         namespace = name
         compileSdkVersion(project.compileSdk)
@@ -121,8 +127,8 @@ private fun <T : BaseExtension> Project.setupBaseModule(
             testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         }
         compileOptions {
-            sourceCompatibility = JavaVersion.VERSION_1_8
-            targetCompatibility = JavaVersion.VERSION_1_8
+            sourceCompatibility = target
+            targetCompatibility = target
         }
         packagingOptions {
             resources.pickFirsts += listOf(
@@ -147,7 +153,7 @@ private fun <T : BaseExtension> Project.setupBaseModule(
     kotlin {
         compilerOptions {
             allWarningsAsErrors by System.getenv("CI").toBoolean()
-            jvmTarget by JvmTarget.JVM_1_8
+            jvmTarget by kotlinTarget
 
             val arguments = mutableListOf(
                 // https://kotlinlang.org/docs/compiler-reference.html#progressive

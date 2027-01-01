@@ -13,7 +13,10 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
+import jm.compile.javaToolchainVersion
+import jm.compile.javaVersion
 import jm.compile.setupKotlinJvmModule
+import org.jetbrains.kotlin.gradle.dsl.JvmTarget
 
 plugins {
     id("org.jetbrains.kotlin.jvm")
@@ -27,12 +30,13 @@ dependencies {
 }
 
 java {
-    sourceCompatibility = JavaVersion.VERSION_1_8
-    targetCompatibility = JavaVersion.VERSION_1_8
+    sourceCompatibility = JavaVersion.toVersion(project.javaVersion)
+    targetCompatibility = JavaVersion.toVersion(project.javaVersion)
 }
 
 kotlin {
+    jvmToolchain(project.javaToolchainVersion)
     compilerOptions {
-        jvmTarget.set(org.jetbrains.kotlin.gradle.dsl.JvmTarget.JVM_1_8)
+        jvmTarget.set(JvmTarget.fromTarget(project.javaVersion))
     }
 }

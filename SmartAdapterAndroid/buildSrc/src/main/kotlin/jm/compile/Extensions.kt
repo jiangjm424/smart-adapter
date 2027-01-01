@@ -15,6 +15,12 @@ val Project.targetSdk: Int
 val Project.compileSdk: Int
     get() = intProperty("compileSdk")
 
+val Project.javaVersion: String
+    get() = stringProperty("javaVersion")
+
+val Project.javaToolchainVersion: Int
+    get() = intProperty("javaToolchainVersion")
+
 val Project.groupId: String
     get() = stringProperty("POM_GROUP_ID")
 

@@ -11,7 +11,9 @@ import org.gradle.api.JavaVersion
 import org.gradle.api.Project
 import org.gradle.api.plugins.JavaPluginExtension
 import org.gradle.kotlin.dsl.configure
+import org.jetbrains.kotlin.gradle.dsl.JvmTarget
 import org.jetbrains.kotlin.gradle.dsl.KotlinBaseExtension
+import org.jetbrains.kotlin.gradle.tasks.KotlinJvmCompile
 
 fun Project.setupComposeLibraryModule(name: String, action: LibraryExtension.() -> Unit = {}) {
     setupDocumentation()
@@ -97,7 +99,11 @@ private fun ApplicationExtension.setupCompose(javaVersion: JavaVersion) {
 
 private fun Project.setupKotlinToolchain() {
     extensions.configure<KotlinBaseExtension> {
-        jvmToolchain(project.javaVersion)
+        jvmToolchain(project.javaToolchainVersion)
+    }
+    val target = JvmTarget.fromTarget(javaVersion.toString())
+    tasks.withType(KotlinJvmCompile::class.java).configureEach {
+        compilerOptions.jvmTarget.set(target)
     }
 }
 
